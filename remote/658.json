@@ -1,16 +1,16 @@
 {
  "id": 658,
- "title": "La cour de Mariam",
+ "title": "La ruche",
  "collection": 10,
- "intro": "Mariam avait promis de réparer la cour avant la fin de la saison.",
- "story": "Mariam avait promis de réparer la cour avant la fin de la saison.\n\nLes semaines passèrent, les excuses aussi, et la confiance des voisins s'usa.\n\nMariam finit par tout avouer et tint enfin parole, même si c'était tard.",
- "lesson": "Une promesse tenue en retard vaut mieux qu'une promesse oubliée.",
- "advice": "Ne promets que ce que tu peux faire, et dis vite quand tu ne peux pas.",
- "finale": "La parole donnée est une dette qu'on paie avec ses actes.",
- "title_en": "Mariam's Courtyard",
- "intro_en": "Mariam had promised to repair the Courtyard before the season ended.",
- "story_en": "Mariam had promised to repair the Courtyard before the season ended.\n\nWeeks passed, and so did the excuses, and the neighbors' trust wore thin.\n\nMariam finally confessed and kept the word, even if late.",
- "lesson_en": "A promise kept late is better than a promise forgotten.",
- "advice_en": "Only promise what you can do, and say early when you cannot.",
- "finale_en": "A given word is a debt paid with actions."
+ "intro": "Une abeille voulait faire seule le miel de toute la ruche.",
+ "story": "Dans une ruche, une jeune abeille voulait prouver qu'elle valait plus que les autres. Elle partit seule chaque matin, revint chaque soir épuisée, et refusa l'aide de ses sœurs. Pourtant, au bout d'un mois, elle n'avait rapporté que quelques gouttes.\n\nUne vieille abeille lui expliqua : « Une ruche n'est pas une somme d'abeilles, c'est une danse. Tu apportes le nectar, l'autre le transforme, l'autre le garde. » La jeune abeille rejoignit le groupe, et en une semaine, les cellules débordaient de miel.",
+ "lesson": "Le travail en équipe produit plus que la somme des efforts isolés.",
+ "advice": "Accepte l'aide, et propose la tienne : le résultat sera plus grand.",
+ "finale": "Une seule abeille ne fait pas le miel.",
+ "title_en": "The Beehive",
+ "intro_en": "One bee wanted to make all the hive's honey alone.",
+ "story_en": "In a hive, a young bee wanted to prove she was worth more than the others. She left alone each morning, returned exhausted each evening, and refused her sisters' help. Yet after a month she had brought back only a few drops.\n\nAn old bee explained: 'A hive is not a sum of bees, it is a dance. You bring the nectar, another transforms it, another stores it.' The young bee joined the group, and within a week the cells overflowed with honey.",
+ "lesson_en": "Teamwork produces more than the sum of isolated efforts.",
+ "advice_en": "Accept help, and offer yours: the result will be bigger.",
+ "finale_en": "A single bee does not make honey."
 }

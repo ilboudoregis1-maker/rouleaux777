@@ -1,16 +1,16 @@
 {
  "id": 660,
- "title": "La lettre de Mariam",
+ "title": "Le feu de brousse",
  "collection": 1,
- "intro": "Mariam partageait la lettre avec tout le quartier depuis des années.",
- "story": "Mariam partageait la lettre avec tout le quartier depuis des années.\n\nUn jour, un voisin se plaignit, et Mariam voulut tout garder pour lui.\n\nMais en restant seul, il vit combien le partage rendait sa vie plus riche.",
- "lesson": "Ce qu'on partage grandit, ce qu'on garde seul s'éteint.",
- "advice": "Offre un peu de ce que tu as avant que le besoin ne te le demande.",
- "finale": "Celui qui donne ne s'appauvrit jamais vraiment.",
- "title_en": "Mariam's Letter",
- "intro_en": "Mariam had shared the Letter with the whole neighborhood for years.",
- "story_en": "Mariam had shared the Letter with the whole neighborhood for years.\n\nOne day a neighbor complained, and Mariam wanted to keep everything.\n\nBut alone, Mariam saw how sharing made life richer.",
- "lesson_en": "What we share grows; what we keep alone fades.",
- "advice_en": "Offer some of what you have before need asks for it.",
- "finale_en": "The one who gives never truly grows poor."
+ "intro": "Une petite braise oubliée brûla une saison entière de récolte.",
+ "story": "Boubacar avait brûlé des herbes sèches pour nettoyer son champ, puis était rentré déjeuner sans vérifier le feu. Une braise, poussée par le vent, atteignit un champ voisin. En quelques heures, le feu avait avalé trois champs et la réserve de grain de la famille Diallo.\n\nBoubacar passa des semaines à aider à reconstruire, sans jamais pouvoir effacer ce qu'il avait fait. Il comprit qu'un petit oubli n'est petit que si rien ne brûle autour. Depuis, il ne quitte plus un feu avant d'avoir versé de l'eau sur chaque braise.",
+ "lesson": "Une négligence minime peut avoir des conséquences immenses pour les autres.",
+ "advice": "Termine toujours complètement ce que tu commences, surtout s'il y a un risque.",
+ "finale": "Qui éteint ses braises protège les champs des autres.",
+ "title_en": "The Bush Fire",
+ "intro_en": "A small forgotten ember burned an entire season's harvest.",
+ "story_en": "Boubacar had burned dry grass to clear his field, then gone home for lunch without checking the fire. One ember, pushed by the wind, reached a neighboring field. Within hours the fire had swallowed three fields and the Diallo family's grain reserve.\n\nBoubacar spent weeks helping to rebuild, never able to erase what he had done. He understood that a small oversight is small only if nothing burns nearby. Since then he never leaves a fire before pouring water on every ember.",
+ "lesson_en": "A minimal negligence can have immense consequences for others.",
+ "advice_en": "Always finish completely what you begin, especially if there is a risk.",
+ "finale_en": "Whoever puts out their embers protects others' fields."
 }

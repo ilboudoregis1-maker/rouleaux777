@@ -1,16 +1,16 @@
 {
  "id": 655,
- "title": "La pirogue de Mariam",
+ "title": "Le puits tari",
  "collection": 7,
- "intro": "Mariam avait perdu la pirogue par négligence.",
- "story": "Mariam avait perdu la pirogue par négligence.\n\nIl accusa d'abord le vent, puis ses frères, puis la malchance.\n\nQuand Mariam reconnut son erreur, la solution apparut aussitôt.",
- "lesson": "Reconnaître sa faute est le premier pas pour la réparer.",
- "advice": "Au lieu de chercher un coupable, cherche ce que tu peux corriger.",
- "finale": "L'humilité ouvre les portes que l'orgueil verrouille.",
- "title_en": "Mariam's Canoe",
- "intro_en": "Mariam had lost the Canoe through carelessness.",
- "story_en": "Mariam had lost the Canoe through carelessness.\n\nFirst blamed the wind, then the brothers, then bad luck.\n\nWhen Mariam admitted the mistake, the solution appeared at once.",
- "lesson_en": "Admitting a fault is the first step to repairing it.",
- "advice_en": "Instead of seeking a culprit, seek what you can fix.",
- "finale_en": "Humility opens doors that pride locks."
+ "intro": "Quand le puits se mit à baisser, personne n'avait pensé à l'économiser.",
+ "story": "Pendant des années, le puits du village avait donné de l'eau sans qu'on y pense. On lavait, on arrosait, on gaspillait. Puis la saison sèche arriva, et le niveau baissa de jour en jour. Au bout d'un mois, il ne restait plus qu'un fond de boue.\n\nLes femmes durent marcher deux heures pour trouver de l'eau. Les anciens réunirent le village : « Ce que nous ne comptons pas, nous le perdons. » On fit des règles : arroser le soir, réutiliser l'eau, creuser plus profond. Quand la pluie revint, on garda ces règles.",
+ "lesson": "On gaspille ce qu'on croit inépuisable.",
+ "advice": "Prends soin des ressources partagées avant qu'elles ne manquent.",
+ "finale": "Le puits qu'on économise ne tarit jamais.",
+ "title_en": "The Dry Well",
+ "intro_en": "When the well began to drop, nobody had thought to save it.",
+ "story_en": "For years the village well had given water without anyone thinking about it. People washed, watered, wasted. Then the dry season came and the level dropped each day. Within a month only a bed of mud remained.\n\nThe women had to walk two hours to find water. The elders gathered the village: 'What we do not count, we lose.' Rules were made: water in the evening, reuse water, dig deeper. When rain returned, the rules were kept.",
+ "lesson_en": "We waste what we believe inexhaustible.",
+ "advice_en": "Take care of shared resources before they run short.",
+ "finale_en": "The well we save never runs dry."
 }

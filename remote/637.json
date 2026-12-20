@@ -1,16 +1,16 @@
 {
  "id": 637,
- "title": "La machine de Salif",
+ "title": "La visite du griot",
  "collection": 11,
- "intro": "Salif avait perdu la machine par négligence.",
- "story": "Salif avait perdu la machine par négligence.\n\nIl accusa d'abord le vent, puis ses frères, puis la malchance.\n\nQuand Salif reconnut son erreur, la solution apparut aussitôt.",
- "lesson": "Reconnaître sa faute est le premier pas pour la réparer.",
- "advice": "Au lieu de chercher un coupable, cherche ce que tu peux corriger.",
- "finale": "L'humilité ouvre les portes que l'orgueil verrouille.",
- "title_en": "Salif's Machine",
- "intro_en": "Salif had lost the Machine through carelessness.",
- "story_en": "Salif had lost the Machine through carelessness.\n\nFirst blamed the wind, then the brothers, then bad luck.\n\nWhen Salif admitted the mistake, the solution appeared at once.",
- "lesson_en": "Admitting a fault is the first step to repairing it.",
- "advice_en": "Instead of seeking a culprit, seek what you can fix.",
- "finale_en": "Humility opens doors that pride locks."
+ "intro": "Le griot ne chanta que des louanges, et le chef s'ennuya.",
+ "story": "Un griot réputé chanta pendant des heures la grandeur du chef : ses victoires, sa sagesse, sa générosité. Le chef sourit, puis s'agita, puis bâilla. Il y avait trop de louanges et pas une once de vérité.\n\n« Personne ne m'a parlé de mes erreurs depuis longtemps », dit-il. Le griot hésita, puis chanta l'histoire d'un chef qui avait ignoré la sécheresse parce qu'on ne lui en parlait pas. Le lendemain, le chef réunit les anciens, et ses réserves de grain furent prêtes.",
+ "lesson": "La flatterie fait plaisir mais n'apprend rien.",
+ "advice": "Entoure-toi de gens qui te disent la vérité avec respect, et remercie-les.",
+ "finale": "Qui n'entend que des louanges marche vers le fossé.",
+ "title_en": "The Griot's Visit",
+ "intro_en": "The griot sang only praise, and the chief grew bored.",
+ "story_en": "A famous griot sang for hours of the chief's greatness: his victories, wisdom, generosity. The chief smiled, then fidgeted, then yawned. There was too much praise and not an ounce of truth.\n\n'Nobody has told me of my mistakes in a long time,' he said. The griot hesitated, then sang of a chief who ignored a drought because nobody spoke of it. The next day the chief gathered the elders, and his grain reserves were ready.",
+ "lesson_en": "Flattery pleases but teaches nothing.",
+ "advice_en": "Surround yourself with people who tell you the truth respectfully, and thank them.",
+ "finale_en": "Whoever hears only praise walks toward the ditch."
 }

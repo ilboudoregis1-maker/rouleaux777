@@ -1,16 +1,16 @@
 {
  "id": 644,
- "title": "Le pont de Mariam",
+ "title": "L'apprenti forgeron",
  "collection": 7,
- "intro": "Mariam apprenait à se servir de le pont auprès d'un vieux sage.",
- "story": "Mariam apprenait à se servir de le pont auprès d'un vieux sage.\n\nDécouragé par les échecs, Mariam voulut tout abandonner.\n\nLe sage sourit : « Chaque échec est une marche. » Mariam persévéra et réussit.",
- "lesson": "La patience transforme les échecs en leçons.",
- "advice": "Fixe-toi un petit progrès par jour, et fête-le.",
- "finale": "Rien de grand ne naît sans la patience de recommencer.",
- "title_en": "Mariam's Bridge",
- "intro_en": "Mariam was learning to use the Bridge from an old sage.",
- "story_en": "Mariam was learning to use the Bridge from an old sage.\n\nDiscouraged by failures, Mariam wanted to quit.\n\nThe sage smiled: \"Every failure is a step.\" Mariam persevered and succeeded.",
- "lesson_en": "Patience turns failures into lessons.",
- "advice_en": "Set a small daily progress goal, and celebrate it.",
- "finale_en": "Nothing great is born without the patience to begin again."
+ "intro": "Sékou voulait frapper le fer dès le premier jour.",
+ "story": "Sékou arriva chez le forgeron avec l'envie de frapper l'enclume. Pendant trois semaines, on lui donna un balai, du bois à porter et le soufflet à actionner. Il se plaignit : « Quand est-ce que je forge ? » Le maître répondit : « Quand tu sauras lire le feu. »\n\nUn jour, Sékou remarqua que la braise passait du rouge sombre au jaune clair. Il le dit sans y penser. Le forgeron sourit : « Voilà, tu lis déjà. » Le lendemain, on lui mit le marteau en main, et ses premiers coups étaient déjà justes.",
+ "lesson": "Les gestes qu'on croit secondaires préparent les gestes importants.",
+ "advice": "Quand on te confie une tâche simple, cherche ce qu'elle t'apprend avant de la juger.",
+ "finale": "Le feu se lit avant de se forger.",
+ "title_en": "The Blacksmith's Apprentice",
+ "intro_en": "Sékou wanted to hammer iron from the first day.",
+ "story_en": "Sékou came to the blacksmith eager to strike the anvil. For three weeks he was given a broom, wood to carry and the bellows to pump. He complained: 'When do I get to forge?' The master answered: 'When you can read the fire.'\n\nOne day Sékou noticed the embers shift from dark red to pale yellow. He said so without thinking. The blacksmith smiled: 'There, you already read it.' The next day a hammer was placed in his hand, and his first strikes were already true.",
+ "lesson_en": "The gestures we think secondary prepare the important ones.",
+ "advice_en": "When given a simple task, look for what it teaches before judging it.",
+ "finale_en": "Fire is read before it is forged."
 }

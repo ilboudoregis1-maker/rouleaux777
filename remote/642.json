@@ -1,16 +1,16 @@
 {
  "id": 642,
- "title": "Le panier de Mariam",
+ "title": "Le tailleur et la mesure",
  "collection": 5,
- "intro": "Mariam partageait le panier avec tout le quartier depuis des années.",
- "story": "Mariam partageait le panier avec tout le quartier depuis des années.\n\nUn jour, un voisin se plaignit, et Mariam voulut tout garder pour lui.\n\nMais en restant seul, il vit combien le partage rendait sa vie plus riche.",
- "lesson": "Ce qu'on partage grandit, ce qu'on garde seul s'éteint.",
- "advice": "Offre un peu de ce que tu as avant que le besoin ne te le demande.",
- "finale": "Celui qui donne ne s'appauvrit jamais vraiment.",
- "title_en": "Mariam's Basket",
- "intro_en": "Mariam had shared the Basket with the whole neighborhood for years.",
- "story_en": "Mariam had shared the Basket with the whole neighborhood for years.\n\nOne day a neighbor complained, and Mariam wanted to keep everything.\n\nBut alone, Mariam saw how sharing made life richer.",
- "lesson_en": "What we share grows; what we keep alone fades.",
- "advice_en": "Offer some of what you have before need asks for it.",
- "finale_en": "The one who gives never truly grows poor."
+ "intro": "Ibrahim coupait le tissu d'un seul coup, sans jamais mesurer deux fois.",
+ "story": "Ibrahim était fier de couper le tissu à l'œil. Un jour, pour un mariage, il coupa le tissu d'un boubou sans reprendre les mesures. Le client l'essaya : trop court de trois doigts. Le tissu coûteux était perdu, et le mariage était dans deux jours.\n\nSon maître, qui le regardait travailler, lui dit : « Mesure deux fois, coupe une fois. » Ibrahim dut emprunter du tissu, travailler deux nuits, et présenter des excuses. Depuis, il garde un ruban autour du cou et ne coupe plus avant de l'avoir utilisé.",
+ "lesson": "La fierté du geste rapide coûte cher quand elle remplace la vérification.",
+ "advice": "Pour toute chose qu'on ne peut pas refaire, vérifie une fois de plus avant d'agir.",
+ "finale": "Une minute de mesure vaut une nuit de réparation.",
+ "title_en": "The Tailor's Measure",
+ "intro_en": "Ibrahim cut the cloth in one stroke, never measuring twice.",
+ "story_en": "Ibrahim was proud of cutting cloth by eye. One day, for a wedding, he cut a boubou without rechecking the measurements. The customer tried it on: three fingers too short. The costly cloth was lost, and the wedding was in two days.\n\nHis master, watching, said: 'Measure twice, cut once.' Ibrahim had to borrow cloth, work two nights, and apologize. Since then he keeps a tape around his neck and never cuts before using it.",
+ "lesson_en": "Pride in a quick gesture is costly when it replaces checking.",
+ "advice_en": "For anything that can't be redone, check once more before acting.",
+ "finale_en": "A minute of measuring is worth a night of mending."
 }

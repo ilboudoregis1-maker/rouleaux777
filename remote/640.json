@@ -1,16 +1,16 @@
 {
  "id": 640,
- "title": "La lettre de Salif",
+ "title": "Le pont de bois",
  "collection": 3,
- "intro": "Salif avait promis de réparer la lettre avant la fin de la saison.",
- "story": "Salif avait promis de réparer la lettre avant la fin de la saison.\n\nLes semaines passèrent, les excuses aussi, et la confiance des voisins s'usa.\n\nSalif finit par tout avouer et tint enfin parole, même si c'était tard.",
- "lesson": "Une promesse tenue en retard vaut mieux qu'une promesse oubliée.",
- "advice": "Ne promets que ce que tu peux faire, et dis vite quand tu ne peux pas.",
- "finale": "La parole donnée est une dette qu'on paie avec ses actes.",
- "title_en": "Salif's Letter",
- "intro_en": "Salif had promised to repair the Letter before the season ended.",
- "story_en": "Salif had promised to repair the Letter before the season ended.\n\nWeeks passed, and so did the excuses, and the neighbors' trust wore thin.\n\nSalif finally confessed and kept the word, even if late.",
- "lesson_en": "A promise kept late is better than a promise forgotten.",
- "advice_en": "Only promise what you can do, and say early when you cannot.",
- "finale_en": "A given word is a debt paid with actions."
+ "intro": "Chaque matin, un vieil homme réparait le pont sans que personne ne le remercie.",
+ "story": "Le vieux Boukary réparait chaque matin une planche du pont qui traversait le ruisseau. Les gens passaient sans un mot. Un jour, un jeune homme lui demanda pourquoi il se fatiguait pour des ingrats. Boukary haussa les épaules : « Je ne répare pas pour les remerciements, je répare pour que personne ne tombe. »\n\nQuand Boukary tomba malade, les planches commencèrent à céder. En une semaine, le pont devint dangereux. Les gens comprirent alors ce qu'ils avaient reçu sans le voir, et ils se relayèrent pour l'entretenir à sa place.",
+ "lesson": "Ce qui fonctionne en silence est souvent le fruit du travail de quelqu'un.",
+ "advice": "Remercie ceux dont le travail se remarque seulement quand il s'arrête.",
+ "finale": "Un merci dit à temps coûte moins qu'un pont à reconstruire.",
+ "title_en": "The Wooden Bridge",
+ "intro_en": "Every morning an old man mended the bridge and nobody thanked him.",
+ "story_en": "Old Boukary mended a plank of the bridge over the stream every morning. People crossed without a word. One day a young man asked why he tired himself for ungrateful people. Boukary shrugged: 'I don't mend for thanks, I mend so nobody falls.'\n\nWhen Boukary fell ill, the planks began to give way. Within a week the bridge became dangerous. People then understood what they had received without seeing it, and took turns maintaining it in his place.",
+ "lesson_en": "What works in silence is often someone's labor.",
+ "advice_en": "Thank those whose work is noticed only when it stops.",
+ "finale_en": "A thank-you said in time costs less than a bridge to rebuild."
 }
