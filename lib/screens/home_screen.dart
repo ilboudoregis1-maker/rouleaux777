@@ -15,10 +15,10 @@ class HomeScreen extends StatelessWidget {
 
   String _greet() {
     final h = DateTime.now().hour;
-    if (h < 5) return 'Bonne nuit';
-    if (h < 12) return 'Bonjour';
-    if (h < 18) return 'Bon après-midi';
-    return 'Bonsoir';
+    if (h < 5) return tx('Bonne nuit');
+    if (h < 12) return tx('Bonjour');
+    if (h < 18) return tx('Bon après-midi');
+    return tx('Bonsoir');
   }
 
   @override
@@ -126,7 +126,7 @@ class HomeScreen extends StatelessWidget {
                                 color: Colors.white,
                                 fontWeight: FontWeight.bold,
                                 fontSize: 13)),
-                        Text('$n histoire${n > 1 ? 's' : ''}',
+                        Text((appLang == 'en' ? '$n ${n > 1 ? 'stories' : 'story'}' : '$n histoire${n > 1 ? 's' : ''}'),
                             style: const TextStyle(color: Colors.white70, fontSize: 11)),
                       ]),
                     ],
@@ -137,10 +137,10 @@ class HomeScreen extends StatelessWidget {
           ),
         ),
         if (forYou.isNotEmpty) ...[
-          SectionTitle('Pour vous · ${collectionName(fav!)}'),
+          SectionTitle('${tx('Pour vous')} · ${collectionName(fav!)}'),
           for (final m in forYou) RouleauTile(m),
         ],
-        const SectionTitle('Recommandées'),
+        SectionTitle(tx('Recommandées')),
         for (final m in rec) RouleauTile(m),
         const SizedBox(height: 28),
         Center(
@@ -190,7 +190,7 @@ class HomeScreen extends StatelessWidget {
                       border: Border.all(color: C.gold),
                       borderRadius: BorderRadius.circular(20),
                     ),
-                    child: Text('ROULEAU DU JOUR · ${m.number}',
+                    child: Text('${tx('ROULEAU DU JOUR')} · ${m.number}',
                         style: const TextStyle(
                             color: C.gold, fontSize: 11, letterSpacing: 1.5)),
                   ),

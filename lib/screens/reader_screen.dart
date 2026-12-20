@@ -132,7 +132,7 @@ class _ReaderScreenState extends State<ReaderScreen> {
                   Wrap(spacing: 8, children: [
                     for (var i = 0; i < 3; i++)
                       ChoiceChip(
-                        label: Text(_modeNames[i]),
+                        label: Text(tx(_modeNames[i])),
                         selected: _mode == i,
                         onSelected: (_) {
                           setState(() => _mode = i);
@@ -184,7 +184,7 @@ class _ReaderScreenState extends State<ReaderScreen> {
         backgroundColor: bg,
         foregroundColor: ac,
         systemOverlayStyle: dark ? SystemUiOverlayStyle.light : SystemUiOverlayStyle.dark,
-        title: Text('Rouleau ${widget.meta.number}',
+        title: Text('${tx('Rouleau')} ${widget.meta.number}',
             style: TextStyle(fontSize: 16, color: ac)),
         actions: [
           IconButton(
@@ -271,7 +271,7 @@ class _ReaderScreenState extends State<ReaderScreen> {
         Icon(collectionIcon(s.collection), size: 16, color: col),
         const SizedBox(width: 6),
         Expanded(
-          child: Text('ROULEAU ${num3(s.id)} · ${collectionName(s.collection).toUpperCase()}',
+          child: Text('${tx('ROULEAU')} ${num3(s.id)} · ${collectionName(s.collection).toUpperCase()}',
               style: TextStyle(color: ac, fontSize: 11, letterSpacing: 1.5)),
         ),
       ]),
@@ -438,7 +438,7 @@ class _ShareCardDialogState extends State<_ShareCardDialog> {
           Wrap(spacing: 8, children: [
             for (var i = 0; i < 3; i++)
               ChoiceChip(
-                label: Text(_names[i]),
+                label: Text(tx(_names[i])),
                 selected: _style == i,
                 onSelected: (_) => setState(() => _style = i),
               ),

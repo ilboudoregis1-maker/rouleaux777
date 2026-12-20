@@ -5,6 +5,21 @@ import 'services/user_state.dart';
 String appLang = 'fr';
 
 const Map<String, String> _en = {
+  'Bonne nuit': 'Good night',
+  'Bonjour': 'Good morning',
+  'Bon après-midi': 'Good afternoon',
+  'Bonsoir': 'Good evening',
+  'Recommandées': 'Recommended',
+  'Pour vous': 'For you',
+  'Clair': 'Light',
+  'Sépia': 'Sepia',
+  'Sombre': 'Dark',
+  'Nuit': 'Night',
+  'Or': 'Gold',
+  'Aube': 'Dawn',
+  'ROULEAU': 'SCROLL',
+  'Rouleau': 'Scroll',
+  'ROULEAU DU JOUR': 'SCROLL OF THE DAY',
   'Accueil': 'Home',
   'Bibliothèque': 'Library',
   'Favoris': 'Favorites',
