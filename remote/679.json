@@ -1,16 +1,16 @@
 {
  "id": 679,
- "title": "La mangue de Boureima",
+ "title": "Le jeu de dames",
  "collection": 9,
- "intro": "Boureima avait perdu la mangue par négligence.",
- "story": "Boureima avait perdu la mangue par négligence.\n\nIl accusa d'abord le vent, puis ses frères, puis la malchance.\n\nQuand Boureima reconnut son erreur, la solution apparut aussitôt.",
- "lesson": "Reconnaître sa faute est le premier pas pour la réparer.",
- "advice": "Au lieu de chercher un coupable, cherche ce que tu peux corriger.",
- "finale": "L'humilité ouvre les portes que l'orgueil verrouille.",
- "title_en": "Boureima's Mango",
- "intro_en": "Boureima had lost the Mango through carelessness.",
- "story_en": "Boureima had lost the Mango through carelessness.\n\nFirst blamed the wind, then the brothers, then bad luck.\n\nWhen Boureima admitted the mistake, the solution appeared at once.",
- "lesson_en": "Admitting a fault is the first step to repairing it.",
- "advice_en": "Instead of seeking a culprit, seek what you can fix.",
- "finale_en": "Humility opens doors that pride locks."
+ "intro": "Moussa détestait perdre, et il renversait le plateau quand la partie tournait mal.",
+ "story": "Moussa jouait aux dames avec son cousin chaque soir, mais il ne supportait pas de perdre. Quand la partie tournait mal, il renversait le plateau en accusant son cousin de tricher. Peu à peu, son cousin cessa de jouer avec lui.\n\nUn soir, Moussa perdit sans renverser le plateau. Il souffla : « Bien joué. » Son cousin leva la tête, surpris. « Enfin ! dit-il. J'ai joué avec toi pour le plaisir, pas pour gagner. » Les deux hommes rejouèrent jusque tard, et Moussa découvrit que perdre en riant est un plaisir aussi.",
+ "lesson": "Savoir perdre est la condition pour jouer avec les autres.",
+ "advice": "Quand tu perds, félicite l'autre avant de te plaindre.",
+ "finale": "Le jeu est plus beau que la victoire.",
+ "title_en": "The Checkers Game",
+ "intro_en": "Moussa hated losing, and tipped the board when the game went badly.",
+ "story_en": "Moussa played checkers with his cousin each evening, but couldn't bear losing. When the game turned bad, he tipped the board, accusing his cousin of cheating. Little by little his cousin stopped playing with him.\n\nOne evening Moussa lost without tipping the board. He sighed: 'Well played.' His cousin looked up, surprised. 'At last!' he said. 'I played with you for fun, not to win.' The two men played late, and Moussa discovered that losing with laughter is also a pleasure.",
+ "lesson_en": "Knowing how to lose is the condition for playing with others.",
+ "advice_en": "When you lose, congratulate the other before complaining.",
+ "finale_en": "The game is more beautiful than the victory."
 }

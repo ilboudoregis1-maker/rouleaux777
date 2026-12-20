@@ -1,16 +1,16 @@
 {
  "id": 680,
- "title": "La lettre de Boureima",
+ "title": "Le coin de pêche",
  "collection": 10,
- "intro": "Boureima apprenait à se servir de la lettre auprès d'un vieux sage.",
- "story": "Boureima apprenait à se servir de la lettre auprès d'un vieux sage.\n\nDécouragé par les échecs, Boureima voulut tout abandonner.\n\nLe sage sourit : « Chaque échec est une marche. » Boureima persévéra et réussit.",
- "lesson": "La patience transforme les échecs en leçons.",
- "advice": "Fixe-toi un petit progrès par jour, et fête-le.",
- "finale": "Rien de grand ne naît sans la patience de recommencer.",
- "title_en": "Boureima's Letter",
- "intro_en": "Boureima was learning to use the Letter from an old sage.",
- "story_en": "Boureima was learning to use the Letter from an old sage.\n\nDiscouraged by failures, Boureima wanted to quit.\n\nThe sage smiled: \"Every failure is a step.\" Boureima persevered and succeeded.",
- "lesson_en": "Patience turns failures into lessons.",
- "advice_en": "Set a small daily progress goal, and celebrate it.",
- "finale_en": "Nothing great is born without the patience to begin again."
+ "intro": "Un pêcheur gardait secret son meilleur coin de pêche, jusqu'à ce que la rivière change.",
+ "story": "Lassana connaissait un coin de la rivière où les poissons abondaient. Il le cachait aux autres, et pêchait seul au crépuscule. Il remplissait ses filets, mais personne ne lui parlait plus au marché.\n\nUne crue changea le cours de la rivière, et son coin devint un marais. Lassana se retrouva sans rien, ni coin, ni amis. Ses voisins lui montrèrent leurs coins sans rancune. Depuis, il partage ce qu'il découvre, et le village tout entier mange mieux.",
+ "lesson": "Ce qu'on garde pour soi seul est fragile ; ce qu'on partage tient en réseau.",
+ "advice": "Partage tes bonnes trouvailles, tu seras aidé à ton tour.",
+ "finale": "La rivière change, mais les amis restent.",
+ "title_en": "The Fishing Spot",
+ "intro_en": "A fisherman kept his best fishing spot secret, until the river changed.",
+ "story_en": "Lassana knew a bend in the river where fish abounded. He hid it from others, and fished alone at dusk. He filled his nets, but nobody spoke to him at the market anymore.\n\nA flood changed the river's course, and his spot became a marsh. Lassana found himself with nothing, no spot, no friends. His neighbors showed him their spots without grudge. Since then he shares what he discovers, and the whole village eats better.",
+ "lesson_en": "What we keep for ourselves alone is fragile; what we share holds in a network.",
+ "advice_en": "Share your good finds; you will be helped in turn.",
+ "finale_en": "The river changes, but friends remain."
 }

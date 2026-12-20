@@ -1,16 +1,16 @@
 {
  "id": 698,
- "title": "La cour de Fatou",
+ "title": "La corde et le nœud",
  "collection": 6,
- "intro": "Fatou apprenait à se servir de la cour auprès d'un vieux sage.",
- "story": "Fatou apprenait à se servir de la cour auprès d'un vieux sage.\n\nDécouragé par les échecs, Fatou voulut tout abandonner.\n\nLe sage sourit : « Chaque échec est une marche. » Fatou persévéra et réussit.",
- "lesson": "La patience transforme les échecs en leçons.",
- "advice": "Fixe-toi un petit progrès par jour, et fête-le.",
- "finale": "Rien de grand ne naît sans la patience de recommencer.",
- "title_en": "Fatou's Courtyard",
- "intro_en": "Fatou was learning to use the Courtyard from an old sage.",
- "story_en": "Fatou was learning to use the Courtyard from an old sage.\n\nDiscouraged by failures, Fatou wanted to quit.\n\nThe sage smiled: \"Every failure is a step.\" Fatou persevered and succeeded.",
- "lesson_en": "Patience turns failures into lessons.",
- "advice_en": "Set a small daily progress goal, and celebrate it.",
- "finale_en": "Nothing great is born without the patience to begin again."
+ "intro": "Un nœud serré par la colère devint impossible à défaire en tirant.",
+ "story": "Un pêcheur avait noué sa corde en colère, de toutes ses forces. Le lendemain, le nœud était si serré qu'il ne pouvait plus l'ouvrir. Plus il tirait, plus il serrait. Il passa une heure à se battre contre la corde, de plus en plus énervé.\n\nSon fils, assis près de lui, lui dit : « Papa, essaie de le détendre d'abord. » Le pêcheur lâcha la corde, la laissa reposer, puis la desserra doucement. Le nœud céda en quelques minutes. Il dit à son fils : « Les nœuds, comme les disputes, ne se défont pas par la force. »",
+ "lesson": "Les nœuds et les conflits se défont en desserrant, pas en tirant.",
+ "advice": "Quand quelque chose résiste, relâche d'abord la tension avant de réessayer.",
+ "finale": "La douceur est la clé du nœud.",
+ "title_en": "The Rope and the Knot",
+ "intro_en": "A knot tightened in anger became impossible to undo by pulling.",
+ "story_en": "A fisherman had tied his rope in anger, with all his strength. The next day the knot was so tight he could no longer open it. The more he pulled, the more it tightened. He spent an hour fighting the rope, more and more irritated.\n\nHis son, sitting beside him, said: 'Dad, try loosening it first.' The fisherman let go, let the rope rest, then loosened it gently. The knot gave way in a few minutes. He told his son: 'Knots, like quarrels, are not undone by force.'",
+ "lesson_en": "Knots and conflicts are undone by loosening, not pulling.",
+ "advice_en": "When something resists, release the tension first before trying again.",
+ "finale_en": "Gentleness is the key to the knot."
 }

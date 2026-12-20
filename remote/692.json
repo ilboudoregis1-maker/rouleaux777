@@ -1,16 +1,16 @@
 {
  "id": 692,
- "title": "La lampe de Fatou",
+ "title": "Le menuisier et l'erreur",
  "collection": 11,
- "intro": "Fatou apprenait à se servir de la lampe auprès d'un vieux sage.",
- "story": "Fatou apprenait à se servir de la lampe auprès d'un vieux sage.\n\nDécouragé par les échecs, Fatou voulut tout abandonner.\n\nLe sage sourit : « Chaque échec est une marche. » Fatou persévéra et réussit.",
- "lesson": "La patience transforme les échecs en leçons.",
- "advice": "Fixe-toi un petit progrès par jour, et fête-le.",
- "finale": "Rien de grand ne naît sans la patience de recommencer.",
- "title_en": "Fatou's Lamp",
- "intro_en": "Fatou was learning to use the Lamp from an old sage.",
- "story_en": "Fatou was learning to use the Lamp from an old sage.\n\nDiscouraged by failures, Fatou wanted to quit.\n\nThe sage smiled: \"Every failure is a step.\" Fatou persevered and succeeded.",
- "lesson_en": "Patience turns failures into lessons.",
- "advice_en": "Set a small daily progress goal, and celebrate it.",
- "finale_en": "Nothing great is born without the patience to begin again."
+ "intro": "Un menuisier cacha une erreur sous une couche de peinture, et le meuble céda.",
+ "story": "Brahima avait scié une jambe de table trop courte. Au lieu de la refaire, il la cala avec un petit morceau de bois, puis peignit le tout. Le client fut content. Trois mois plus tard, la table s'effondra pendant un repas de famille.\n\nLe client revint, furieux et blessé. Brahima n'eut pas d'excuse. Il refit la table gratuitement, et en profita pour réparer sa réputation : « Je n'ai pas honte de l'erreur, mais de l'avoir cachée. » Depuis, il montre à ses clients les petits défauts de ses ouvrages, et ils lui font plus confiance.",
+ "lesson": "Cacher une erreur coûte plus cher que de la reconnaître.",
+ "advice": "Avoue tes erreurs dès que tu les vois, et propose de les réparer.",
+ "finale": "Une erreur dite est à moitié réparée.",
+ "title_en": "The Carpenter's Error",
+ "intro_en": "A carpenter hid an error under a coat of paint, and the furniture gave way.",
+ "story_en": "Brahima had sawn a table leg too short. Instead of redoing it, he wedged it with a small bit of wood, then painted everything. The customer was pleased. Three months later the table collapsed during a family meal.\n\nThe customer returned, furious and hurt. Brahima had no excuse. He remade the table for free, and used the occasion to mend his reputation: 'I am not ashamed of the error, but of having hidden it.' Since then he shows his customers the small flaws of his work, and they trust him more.",
+ "lesson_en": "Hiding an error costs more than admitting it.",
+ "advice_en": "Admit your errors as soon as you see them, and offer to fix them.",
+ "finale_en": "A confessed error is half repaired."
 }
