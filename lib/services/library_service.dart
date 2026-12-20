@@ -56,6 +56,20 @@ class LibraryService {
     } catch (_) {}
   }
 
+  Future<void> downloadAll() async {
+    final ids = items.map((m) => m.id).where((id) => !_local.contains(id));
+    for (final id in ids) {
+      final f = await _f('remote_${num3(id)}.json');
+      if (await f.exists()) continue;
+      try {
+        final r = await http
+            .get(Uri.parse('$_base/${num3(id)}.json'))
+            .timeout(const Duration(seconds: 10));
+        if (r.statusCode == 200) await f.writeAsString(utf8.decode(r.bodyBytes));
+      } catch (_) {}
+    }
+  }
+
   RouleauMeta? byId(int id) => _byId[id];
 
   Future<Rouleau> loadStory(int id) async {

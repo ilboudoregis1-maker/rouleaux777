@@ -1,3 +1,4 @@
+import '../widgets/anim_card.dart';
 import '../i18n.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -41,7 +42,9 @@ class RouleauTile extends StatelessWidget {
   final RouleauMeta m;
   const RouleauTile(this.m, {super.key});
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => PressScale(child: _tile(context));
+
+  Widget _tile(BuildContext context) {
     final u = context.watch<UserState>();
     final col = collectionColor(m.collection);
     final prog = u.progress[m.id] ?? 0;

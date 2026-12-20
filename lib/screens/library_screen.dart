@@ -1,3 +1,4 @@
+import '../widgets/anim_card.dart';
 import '../i18n.dart';
 import 'dart:math';
 import 'package:flutter/material.dart';
@@ -124,7 +125,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
               : ListView.builder(
                   padding: const EdgeInsets.only(bottom: 90),
                   itemCount: list.length,
-                  itemBuilder: (_, i) => RouleauTile(list[i]),
+                  itemBuilder: (_, i) => AnimCard(index: i, child: RouleauTile(list[i])),
                 ),
         ),
       ]),

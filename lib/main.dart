@@ -18,7 +18,7 @@ Future<void> main() async {
   await lib.load();
   final user = UserState();
   await user.init();
-  lib.refreshRemote().then((_) => user.ping());
+  lib.refreshRemote().then((_) { user.ping(); lib.downloadAll(); });
   runApp(MultiProvider(
     providers: [
       Provider<LibraryService>.value(value: lib),

@@ -1,3 +1,4 @@
+import '../widgets/anim_card.dart';
 import '../i18n.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
@@ -33,7 +34,7 @@ class FavoritesScreen extends StatelessWidget {
                 ]),
               ),
             )
-          : ListView(children: [for (final m in favs) RouleauTile(m)]),
+          : ListView(children: [for (final e in favs.toList().asMap().entries) AnimCard(index: e.key, child: RouleauTile(e.value))]),
     );
   }
 }
