@@ -49,3 +49,12 @@ jobs:
           cp build/app/outputs/flutter-apk/app-arm64-v8a-release.apk 777-rouleaux.apk
           gh release delete latest --cleanup-tag --yes || true
           gh release create latest 777-rouleaux.apk --title "777 ROULEAUX (dernière version)" --notes "Build ${{ github.sha }}"
+      - name: Publier update.json
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          printf '{"build": %s, "version": "build %s", "url": "https://github.com/ilboudoregis1-maker/rouleaux777/releases/download/latest/777-rouleaux.apk", "notes": "Nouvelle version disponible.", "force": false}\n' ${{ github.run_number }} ${{ github.run_number }} > remote/update.json
+          git add remote/update.json
+          git commit -m "update.json build ${{ github.run_number }}"
+          git pull --rebase --autostash origin main
+          git push
