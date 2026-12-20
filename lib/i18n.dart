@@ -80,8 +80,7 @@ const Map<String, String> _en = {
   'Aucun rouleau trouvé.': 'No scroll found.',
   'Quelle leçon vas-tu découvrir aujourd\'hui ?': 'Which lesson will you discover today?',
   'Lis une histoire. Comprends une leçon. Change ton regard.': 'Read a story. Grasp a lesson. Change your outlook.',
-  'Lis une histoire. Comprends une leçon.\nChange ton regard.': 'Read a story. Grasp a lesson.
-Change your outlook.',
+  'Lis une histoire. Comprends une leçon.\nChange ton regard.': 'Read a story. Grasp a lesson.\nChange your outlook.',
   'Lire': 'Read',
   'Au hasard': 'Random',
   'Mon parcours': 'My journey',
