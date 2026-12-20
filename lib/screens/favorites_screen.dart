@@ -3,6 +3,7 @@ import 'package:provider/provider.dart';
 import '../models/rouleau.dart';
 import '../services/library_service.dart';
 import '../services/user_state.dart';
+import '../theme.dart';
 import 'widgets.dart';
 
 class FavoritesScreen extends StatelessWidget {
@@ -16,14 +17,19 @@ class FavoritesScreen extends StatelessWidget {
         .whereType<RouleauMeta>()
         .toList();
     return Scaffold(
-      appBar: AppBar(title: const Text('Favoris')),
+      appBar: AppBar(title: const Text('Favoris'), actions: const [ThemeToggle()]),
       body: favs.isEmpty
-          ? const Center(
+          ? Center(
               child: Padding(
-                padding: EdgeInsets.all(24),
-                child: Text(
-                    'Appuie sur le signet dans un rouleau pour le retrouver ici.',
-                    textAlign: TextAlign.center),
+                padding: const EdgeInsets.all(32),
+                child: Column(mainAxisSize: MainAxisSize.min, children: [
+                  Icon(Icons.bookmark_border, size: 64, color: context.accent),
+                  const SizedBox(height: 16),
+                  Text(
+                      'Appuie sur le signet dans un rouleau pour le retrouver ici.',
+                      textAlign: TextAlign.center,
+                      style: TextStyle(color: context.muted)),
+                ]),
               ),
             )
           : ListView(children: [for (final m in favs) RouleauTile(m)]),

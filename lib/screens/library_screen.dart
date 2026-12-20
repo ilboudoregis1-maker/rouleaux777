@@ -1,8 +1,11 @@
+import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../models/rouleau.dart';
 import '../services/library_service.dart';
 import '../services/user_state.dart';
+import '../theme.dart';
+import '../ui.dart';
 import 'widgets.dart';
 
 class LibraryScreen extends StatefulWidget {
@@ -38,48 +41,87 @@ class _LibraryScreenState extends State<LibraryScreen> {
     }).toList();
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Bibliothèque')),
+      appBar: AppBar(
+        title: Text(_col == null ? 'Bibliothèque' : collectionName(_col!)),
+        actions: const [ThemeToggle()],
+      ),
+      floatingActionButton: list.isEmpty
+          ? null
+          : FloatingActionButton.extended(
+              backgroundColor: context.accent,
+              foregroundColor: context.isDark ? C.night : Colors.white,
+              icon: const Icon(Icons.shuffle),
+              label: const Text('Surprends-moi'),
+              onPressed: () {
+                final unread = list.where((m) => !u.read.contains(m.id)).toList();
+                final pool = unread.isEmpty ? list : unread;
+                openReader(context, pool[Random().nextInt(pool.length)]);
+              },
+            ),
       body: Column(children: [
         Padding(
-          padding: const EdgeInsets.fromLTRB(16, 8, 16, 0),
+          padding: const EdgeInsets.fromLTRB(16, 4, 16, 8),
           child: TextField(
             onChanged: (v) => setState(() => _q = v),
-            decoration: const InputDecoration(
-              prefixIcon: Icon(Icons.search),
+            decoration: InputDecoration(
+              prefixIcon: const Icon(Icons.search),
               hintText: 'Titre, thème ou numéro',
-              border: OutlineInputBorder(),
+              filled: true,
+              fillColor: context.card,
+              contentPadding: const EdgeInsets.symmetric(vertical: 0),
+              border: OutlineInputBorder(
+                borderRadius: BorderRadius.circular(30),
+                borderSide: BorderSide(color: context.border),
+              ),
+              enabledBorder: OutlineInputBorder(
+                borderRadius: BorderRadius.circular(30),
+                borderSide: BorderSide(color: context.border),
+              ),
             ),
           ),
         ),
-        Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 16),
-          child: Row(children: [
-            Expanded(
-              child: DropdownButton<int?>(
-                isExpanded: true,
-                value: _col,
-                hint: const Text('Toutes les collections'),
-                items: [
-                  const DropdownMenuItem<int?>(
-                      value: null, child: Text('Toutes les collections')),
-                  for (var c = 1; c <= 21; c++)
-                    DropdownMenuItem<int?>(value: c, child: Text('$c. ${collectionName(c)}')),
-                ],
-                onChanged: (v) => setState(() => _col = v),
+        SizedBox(
+          height: 44,
+          child: ListView(
+            scrollDirection: Axis.horizontal,
+            padding: const EdgeInsets.symmetric(horizontal: 12),
+            children: [
+              Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 4),
+                child: FilterChip(
+                  avatar: const Icon(Icons.visibility_off_outlined, size: 16),
+                  label: const Text('Non lus'),
+                  selected: _unreadOnly,
+                  onSelected: (v) => setState(() => _unreadOnly = v),
+                ),
               ),
-            ),
-            const SizedBox(width: 8),
-            FilterChip(
-              label: const Text('Non lus'),
-              selected: _unreadOnly,
-              onSelected: (v) => setState(() => _unreadOnly = v),
-            ),
-          ]),
+              Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 4),
+                child: ChoiceChip(
+                  label: const Text('Toutes'),
+                  selected: _col == null,
+                  onSelected: (_) => setState(() => _col = null),
+                ),
+              ),
+              for (var c = 1; c <= 21; c++)
+                Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 4),
+                  child: ChoiceChip(
+                    avatar: Icon(collectionIcon(c), size: 16),
+                    label: Text(collectionName(c)),
+                    selected: _col == c,
+                    onSelected: (_) => setState(() => _col = c),
+                  ),
+                ),
+            ],
+          ),
         ),
+        const SizedBox(height: 4),
         Expanded(
           child: list.isEmpty
               ? const Center(child: Text('Aucun résultat.'))
               : ListView.builder(
+                  padding: const EdgeInsets.only(bottom: 90),
                   itemCount: list.length,
                   itemBuilder: (_, i) => RouleauTile(list[i]),
                 ),

@@ -1,6 +1,6 @@
 import 'dart:async';
 import 'dart:convert';
-import 'package:flutter/foundation.dart';
+import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class UserState extends ChangeNotifier {
@@ -10,6 +10,10 @@ class UserState extends ChangeNotifier {
   final List<int> history = [];
   final Map<int, double> progress = {};
   double fontSize = 18;
+  ThemeMode themeMode = ThemeMode.light; // clair par défaut
+  int streak = 0;
+  int bestStreak = 0;
+  String? lastDay;
   Timer? _debounce;
 
   List<int> _list(String k) =>
@@ -26,8 +30,48 @@ class UserState extends ChangeNotifier {
           (k, v) => progress[int.parse(k)] = (v as num).toDouble());
     }
     fontSize = _p.getDouble('font') ?? 18;
+    themeMode = _p.getString('theme') == 'dark' ? ThemeMode.dark : ThemeMode.light;
+    streak = _p.getInt('streak') ?? 0;
+    bestStreak = _p.getInt('best') ?? 0;
+    lastDay = _p.getString('lastDay');
   }
 
+  // --- Thème ---
+  void toggleTheme() {
+    themeMode = themeMode == ThemeMode.dark ? ThemeMode.light : ThemeMode.dark;
+    _p.setString('theme', themeMode == ThemeMode.dark ? 'dark' : 'light');
+    notifyListeners();
+  }
+
+  // --- Série de jours ---
+  DateTime get _today {
+    final n = DateTime.now();
+    return DateTime(n.year, n.month, n.day);
+  }
+
+  int get currentStreak {
+    if (lastDay == null) return 0;
+    final diff = _today.difference(DateTime.parse(lastDay!)).inDays;
+    return diff <= 1 ? streak : 0;
+  }
+
+  void _touchStreak() {
+    final today = _today;
+    if (lastDay != null) {
+      final diff = today.difference(DateTime.parse(lastDay!)).inDays;
+      if (diff == 0) return;
+      streak = diff == 1 ? streak + 1 : 1;
+    } else {
+      streak = 1;
+    }
+    if (streak > bestStreak) bestStreak = streak;
+    lastDay = today.toIso8601String().substring(0, 10);
+    _p.setString('lastDay', lastDay!);
+    _p.setInt('streak', streak);
+    _p.setInt('best', bestStreak);
+  }
+
+  // --- Favoris / historique / progression ---
   bool isFav(int id) => favorites.contains(id);
 
   void toggleFav(int id) {
@@ -41,6 +85,7 @@ class UserState extends ChangeNotifier {
     history.insert(0, id);
     if (history.length > 50) history.removeLast();
     _p.setStringList('hist', history.map((e) => '$e').toList());
+    _touchStreak();
     notifyListeners();
   }
 

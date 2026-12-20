@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 import 'theme.dart';
 import 'services/library_service.dart';
@@ -26,12 +27,17 @@ Future<void> main() async {
 class App extends StatelessWidget {
   const App({super.key});
   @override
-  Widget build(BuildContext context) => MaterialApp(
-        title: '777 ROULEAUX',
-        debugShowCheckedModeBanner: false,
-        theme: buildTheme(),
-        home: const Shell(),
-      );
+  Widget build(BuildContext context) {
+    final mode = context.select<UserState, ThemeMode>((u) => u.themeMode);
+    return MaterialApp(
+      title: '777 ROULEAUX',
+      debugShowCheckedModeBanner: false,
+      theme: buildTheme(Brightness.light),
+      darkTheme: buildTheme(Brightness.dark),
+      themeMode: mode,
+      home: const Shell(),
+    );
+  }
 }
 
 class Shell extends StatefulWidget {
@@ -52,12 +58,27 @@ class _ShellState extends State<Shell> {
         ]),
         bottomNavigationBar: NavigationBar(
           selectedIndex: _i,
-          onDestinationSelected: (i) => setState(() => _i = i),
+          onDestinationSelected: (i) {
+            HapticFeedback.selectionClick();
+            setState(() => _i = i);
+          },
           destinations: const [
-            NavigationDestination(icon: Icon(Icons.home_outlined), label: 'Accueil'),
-            NavigationDestination(icon: Icon(Icons.menu_book_outlined), label: 'Bibliothèque'),
-            NavigationDestination(icon: Icon(Icons.bookmark_border), label: 'Favoris'),
-            NavigationDestination(icon: Icon(Icons.insights_outlined), label: 'Parcours'),
+            NavigationDestination(
+                icon: Icon(Icons.home_outlined),
+                selectedIcon: Icon(Icons.home),
+                label: 'Accueil'),
+            NavigationDestination(
+                icon: Icon(Icons.menu_book_outlined),
+                selectedIcon: Icon(Icons.menu_book),
+                label: 'Bibliothèque'),
+            NavigationDestination(
+                icon: Icon(Icons.bookmark_border),
+                selectedIcon: Icon(Icons.bookmark),
+                label: 'Favoris'),
+            NavigationDestination(
+                icon: Icon(Icons.insights_outlined),
+                selectedIcon: Icon(Icons.insights),
+                label: 'Parcours'),
           ],
         ),
       );
