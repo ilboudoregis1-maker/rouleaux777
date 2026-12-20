@@ -1,0 +1,9 @@
+build/
+.dart_tool/
+.packages
+.flutter-plugins*
+android/
+ios/
+web/
+test/
+pubspec.lock
