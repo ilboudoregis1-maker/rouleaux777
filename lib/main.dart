@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 import 'theme.dart';
+import 'i18n.dart';
 import 'splash.dart';
 import 'services/library_service.dart';
 import 'services/user_state.dart';
@@ -64,23 +65,23 @@ class _ShellState extends State<Shell> {
             HapticFeedback.selectionClick();
             setState(() => _i = i);
           },
-          destinations: const [
+          destinations: [
             NavigationDestination(
                 icon: Icon(Icons.home_outlined),
                 selectedIcon: Icon(Icons.home),
-                label: 'Accueil'),
+                label: tr(context, 'Accueil')),
             NavigationDestination(
                 icon: Icon(Icons.menu_book_outlined),
                 selectedIcon: Icon(Icons.menu_book),
-                label: 'Bibliothèque'),
+                label: tr(context, 'Bibliothèque')),
             NavigationDestination(
                 icon: Icon(Icons.bookmark_border),
                 selectedIcon: Icon(Icons.bookmark),
-                label: 'Favoris'),
+                label: tr(context, 'Favoris')),
             NavigationDestination(
                 icon: Icon(Icons.insights_outlined),
                 selectedIcon: Icon(Icons.insights),
-                label: 'Parcours'),
+                label: tr(context, 'Parcours')),
           ],
         ),
       );

@@ -9,6 +9,7 @@ class UserState extends ChangeNotifier {
   final Set<int> read = {};
   final List<int> history = [];
   final Map<int, double> progress = {};
+  String lang = 'fr';
   double fontSize = 18;
   ThemeMode themeMode = ThemeMode.light; // clair par défaut
   int streak = 0;
@@ -29,11 +30,18 @@ class UserState extends ChangeNotifier {
       (jsonDecode(raw) as Map<String, dynamic>).forEach(
           (k, v) => progress[int.parse(k)] = (v as num).toDouble());
     }
+    lang = _p.getString('lang') ?? 'fr';
     fontSize = _p.getDouble('font') ?? 18;
     themeMode = _p.getString('theme') == 'dark' ? ThemeMode.dark : ThemeMode.light;
     streak = _p.getInt('streak') ?? 0;
     bestStreak = _p.getInt('best') ?? 0;
     lastDay = _p.getString('lastDay');
+  }
+
+  void setLang(String v) {
+    lang = v;
+    _p.setString('lang', v);
+    notifyListeners();
   }
 
   // --- Thème ---
