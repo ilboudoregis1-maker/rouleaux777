@@ -31,13 +31,15 @@ class App extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final mode = context.select<UserState, ThemeMode>((u) => u.themeMode);
+    final lang = context.select<UserState, String>((u) => u.lang);
     return MaterialApp(
+      key: ValueKey(lang),
       title: '777 ROULEAUX',
       debugShowCheckedModeBanner: false,
       theme: buildTheme(Brightness.light),
       darkTheme: buildTheme(Brightness.dark),
       themeMode: mode,
-      home: const SplashScreen(next: Shell()),
+      home: splashDone ? const Shell() : const SplashScreen(next: Shell()),
     );
   }
 }

@@ -1,3 +1,4 @@
+import '../i18n.dart';
 import 'dart:io';
 import 'dart:math';
 import 'dart:ui' as ui;
@@ -125,7 +126,7 @@ class _ReaderScreenState extends State<ReaderScreen> {
                 mainAxisSize: MainAxisSize.min,
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  const Text('Apparence de lecture',
+                  Text(tx('Apparence de lecture'),
                       style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
                   const SizedBox(height: 12),
                   Wrap(spacing: 8, children: [
@@ -140,7 +141,7 @@ class _ReaderScreenState extends State<ReaderScreen> {
                       ),
                   ]),
                   const SizedBox(height: 16),
-                  const Text('Taille du texte'),
+                  Text(tx('Taille du texte')),
                   Slider(
                     min: 14,
                     max: 30,
@@ -198,10 +199,10 @@ class _ReaderScreenState extends State<ReaderScreen> {
             PopupMenuButton<String>(
               icon: const Icon(Icons.share_outlined),
               onSelected: _share,
-              itemBuilder: (_) => const [
-                PopupMenuItem(value: 'card', child: Text('Carte visuelle')),
-                PopupMenuItem(value: 'lesson', child: Text('Partager la leçon')),
-                PopupMenuItem(value: 'story', child: Text('Partager l\'histoire')),
+              itemBuilder: (_) => [
+                PopupMenuItem(value: 'card', child: Text(tx('Carte visuelle'))),
+                PopupMenuItem(value: 'lesson', child: Text(tx('Partager la leçon'))),
+                PopupMenuItem(value: 'story', child: Text(tx('Partager l\'histoire'))),
               ],
             ),
         ],
@@ -244,7 +245,7 @@ class _ReaderScreenState extends State<ReaderScreen> {
               mainAxisSize: MainAxisSize.min,
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(_speaking ? 'Lecture audio en cours…' : 'Écouter cette histoire',
+                Text(_speaking ? tx('Lecture audio en cours…') : tx('Écouter cette histoire'),
                     style: TextStyle(color: fg, fontSize: 13, fontWeight: FontWeight.w600)),
                 Text(
                     '${(prog * 100).round()} % · ${mins <= 0 ? "terminé" : "~$mins min restantes"}',
@@ -346,7 +347,7 @@ class _ReaderScreenState extends State<ReaderScreen> {
           Clipboard.setData(ClipboardData(text: '« ${s.finale} »'));
           HapticFeedback.mediumImpact();
           ScaffoldMessenger.of(context)
-              .showSnackBar(const SnackBar(content: Text('Phrase copiée')));
+              .showSnackBar(SnackBar(content: Text(tx('Phrase copiée'))));
         },
         child: Container(
           padding: const EdgeInsets.fromLTRB(18, 6, 6, 6),
@@ -427,7 +428,7 @@ class _ShareCardDialogState extends State<_ShareCardDialog> {
                 const SizedBox(height: 28),
                 Text('— ${r.title}', style: TextStyle(color: a, fontSize: 13)),
                 const SizedBox(height: 18),
-                Text('Lis une histoire. Comprends une leçon.\nChange ton regard.',
+                Text(tx('Lis une histoire. Comprends une leçon.\nChange ton regard.'),
                     textAlign: TextAlign.center,
                     style: TextStyle(color: t.withAlpha(200), fontSize: 10)),
               ]),
@@ -446,7 +447,7 @@ class _ShareCardDialogState extends State<_ShareCardDialog> {
           FilledButton.icon(
             onPressed: _capture,
             icon: const Icon(Icons.share),
-            label: const Text('Partager la carte'),
+            label: Text(tx('Partager la carte')),
           ),
         ]),
       ),

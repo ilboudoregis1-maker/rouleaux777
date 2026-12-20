@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:convert';
 import 'package:flutter/material.dart';
+import '../i18n.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class UserState extends ChangeNotifier {
@@ -31,6 +32,7 @@ class UserState extends ChangeNotifier {
           (k, v) => progress[int.parse(k)] = (v as num).toDouble());
     }
     lang = _p.getString('lang') ?? 'fr';
+    appLang = lang;
     fontSize = _p.getDouble('font') ?? 18;
     themeMode = _p.getString('theme') == 'dark' ? ThemeMode.dark : ThemeMode.light;
     streak = _p.getInt('streak') ?? 0;
@@ -40,6 +42,7 @@ class UserState extends ChangeNotifier {
 
   void setLang(String v) {
     lang = v;
+    appLang = v;
     _p.setString('lang', v);
     notifyListeners();
   }

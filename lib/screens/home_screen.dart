@@ -1,3 +1,4 @@
+import '../i18n.dart';
 import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
@@ -26,7 +27,7 @@ class HomeScreen extends StatelessWidget {
     final u = context.watch<UserState>();
     final items = lib.items;
     if (items.isEmpty) {
-      return const Scaffold(body: Center(child: Text('Aucun rouleau trouvé.')));
+      return Scaffold(body: Center(child: Text(tx('Aucun rouleau trouvé.'))));
     }
     final now = DateTime.now();
     final day = now.difference(DateTime(now.year, 1, 1)).inDays;
@@ -58,7 +59,7 @@ class HomeScreen extends StatelessWidget {
               style: TextStyle(
                   letterSpacing: 2, fontWeight: FontWeight.bold, fontSize: 16)),
         ]),
-        actions: const [ThemeToggle()],
+        actions: [LangToggle(), ThemeToggle()],
       ),
       body: ListView(padding: const EdgeInsets.only(bottom: 24), children: [
         FadeIn(
@@ -69,7 +70,7 @@ class HomeScreen extends StatelessWidget {
                   style: TextStyle(
                       fontSize: 28, fontWeight: FontWeight.bold, color: context.fg)),
               const SizedBox(height: 4),
-              Text('Quelle leçon vas-tu découvrir aujourd\'hui ?',
+              Text(tx('Quelle leçon vas-tu découvrir aujourd\'hui ?'),
                   style: TextStyle(color: context.muted)),
               const SizedBox(height: 14),
               Row(children: [
@@ -145,7 +146,7 @@ class HomeScreen extends StatelessWidget {
         Center(
           child: Padding(
             padding: const EdgeInsets.symmetric(horizontal: 24),
-            child: Text('Lis une histoire. Comprends une leçon. Change ton regard.',
+            child: Text(tx('Lis une histoire. Comprends une leçon. Change ton regard.'),
                 textAlign: TextAlign.center,
                 style: TextStyle(color: context.accent, fontStyle: FontStyle.italic)),
           ),
@@ -208,7 +209,7 @@ class HomeScreen extends StatelessWidget {
                     FilledButton.icon(
                       onPressed: () => openReader(context, m),
                       icon: const Icon(Icons.play_arrow_rounded),
-                      label: const Text('Lire'),
+                      label: Text(tx('Lire')),
                       style: FilledButton.styleFrom(
                           backgroundColor: C.gold, foregroundColor: C.night),
                     ),
@@ -216,7 +217,7 @@ class HomeScreen extends StatelessWidget {
                       onPressed: () =>
                           openReader(context, items[Random().nextInt(items.length)]),
                       icon: const Icon(Icons.shuffle),
-                      label: const Text('Au hasard'),
+                      label: Text(tx('Au hasard')),
                       style: OutlinedButton.styleFrom(
                           foregroundColor: Colors.white,
                           side: const BorderSide(color: Colors.white54)),

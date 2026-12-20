@@ -1,3 +1,4 @@
+import '../i18n.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../models/rouleau.dart';
@@ -43,7 +44,7 @@ class JourneyScreen extends StatelessWidget {
     ];
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Mon parcours'), actions: const [ThemeToggle()]),
+      appBar: AppBar(title: Text(tx('Mon parcours')), actions: [ThemeToggle()]),
       body: ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 32), children: [
         Center(
           child: SizedBox(
@@ -66,7 +67,7 @@ class JourneyScreen extends StatelessWidget {
                   Text('$nRead',
                       style: TextStyle(
                           fontSize: 40, fontWeight: FontWeight.bold, color: context.accent)),
-                  Text('sur 777', style: TextStyle(color: context.muted)),
+                  Text(tx('sur 777'), style: TextStyle(color: context.muted)),
                 ]),
               ]),
             ),
@@ -111,11 +112,11 @@ class JourneyScreen extends StatelessWidget {
         const SectionTitle('Progression par collection'),
         for (var c = 1; c <= 21; c++) _collRow(context, lib, u, c),
         const SectionTitle('Historique de lecture'),
-        if (hist.isEmpty) Text('Rien pour l\'instant.', style: TextStyle(color: context.muted)),
+        if (hist.isEmpty) Text(tx('Rien pour l\'instant.'), style: TextStyle(color: context.muted)),
         for (final m in hist.take(15)) RouleauTile(m),
         const SectionTitle('Leçons déjà découvertes'),
         if (readList.isEmpty)
-          Text('Termine un rouleau pour le débloquer.', style: TextStyle(color: context.muted)),
+          Text(tx('Termine un rouleau pour le débloquer.'), style: TextStyle(color: context.muted)),
         for (final m in readList) RouleauTile(m),
       ]),
     );

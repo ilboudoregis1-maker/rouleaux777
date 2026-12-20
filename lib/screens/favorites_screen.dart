@@ -1,3 +1,4 @@
+import '../i18n.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../models/rouleau.dart';
@@ -17,7 +18,7 @@ class FavoritesScreen extends StatelessWidget {
         .whereType<RouleauMeta>()
         .toList();
     return Scaffold(
-      appBar: AppBar(title: const Text('Favoris'), actions: const [ThemeToggle()]),
+      appBar: AppBar(title: Text(tx('Favoris')), actions: [ThemeToggle()]),
       body: favs.isEmpty
           ? Center(
               child: Padding(

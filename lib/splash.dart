@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+bool splashDone = false;
+
 class SplashScreen extends StatefulWidget {
   final Widget next;
   const SplashScreen({super.key, required this.next});
@@ -16,6 +18,7 @@ class _SplashScreenState extends State<SplashScreen>
   void initState() {
     super.initState();
     _c.forward().whenComplete(() {
+      splashDone = true;
       if (!mounted) return;
       Navigator.of(context).pushReplacement(PageRouteBuilder(
         pageBuilder: (_, __, ___) => widget.next,

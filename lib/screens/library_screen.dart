@@ -1,3 +1,4 @@
+import '../i18n.dart';
 import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
@@ -42,8 +43,8 @@ class _LibraryScreenState extends State<LibraryScreen> {
 
     return Scaffold(
       appBar: AppBar(
-        title: Text(_col == null ? 'Bibliothèque' : collectionName(_col!)),
-        actions: const [ThemeToggle()],
+        title: Text(_col == null ? tx('Bibliothèque') : collectionName(_col!)),
+        actions: [ThemeToggle()],
       ),
       floatingActionButton: list.isEmpty
           ? null
@@ -51,7 +52,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
               backgroundColor: context.accent,
               foregroundColor: context.isDark ? C.night : Colors.white,
               icon: const Icon(Icons.shuffle),
-              label: const Text('Surprends-moi'),
+              label: Text(tx('Surprends-moi')),
               onPressed: () {
                 final unread = list.where((m) => !u.read.contains(m.id)).toList();
                 final pool = unread.isEmpty ? list : unread;
@@ -65,7 +66,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
             onChanged: (v) => setState(() => _q = v),
             decoration: InputDecoration(
               prefixIcon: const Icon(Icons.search),
-              hintText: 'Titre, thème ou numéro',
+              hintText: tx('Titre, thème ou numéro'),
               filled: true,
               fillColor: context.card,
               contentPadding: const EdgeInsets.symmetric(vertical: 0),
@@ -90,7 +91,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
                 padding: const EdgeInsets.symmetric(horizontal: 4),
                 child: FilterChip(
                   avatar: const Icon(Icons.visibility_off_outlined, size: 16),
-                  label: const Text('Non lus'),
+                  label: Text(tx('Non lus')),
                   selected: _unreadOnly,
                   onSelected: (v) => setState(() => _unreadOnly = v),
                 ),
@@ -98,7 +99,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
               Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 4),
                 child: ChoiceChip(
-                  label: const Text('Toutes'),
+                  label: Text(tx('Toutes')),
                   selected: _col == null,
                   onSelected: (_) => setState(() => _col = null),
                 ),
@@ -119,7 +120,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
         const SizedBox(height: 4),
         Expanded(
           child: list.isEmpty
-              ? const Center(child: Text('Aucun résultat.'))
+              ? Center(child: Text(tx('Aucun résultat.')))
               : ListView.builder(
                   padding: const EdgeInsets.only(bottom: 90),
                   itemCount: list.length,

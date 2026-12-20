@@ -1,3 +1,4 @@
+import '../i18n.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
@@ -18,7 +19,7 @@ class ThemeToggle extends StatelessWidget {
   Widget build(BuildContext context) {
     final dark = context.isDark;
     return IconButton(
-      tooltip: dark ? 'Mode clair' : 'Mode sombre',
+      tooltip: dark ? tx('Mode clair') : tx('Mode sombre'),
       onPressed: () {
         HapticFeedback.selectionClick();
         context.read<UserState>().toggleTheme();
