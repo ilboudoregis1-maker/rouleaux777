@@ -1,16 +1,16 @@
 {
  "id": 722,
- "title": "Le panier de Rasmané",
+ "title": "Le cahier de devoirs",
  "collection": 8,
- "intro": "Rasmané apprenait à se servir de le panier auprès d'un vieux sage.",
- "story": "Rasmané apprenait à se servir de le panier auprès d'un vieux sage.\n\nDécouragé par les échecs, Rasmané voulut tout abandonner.\n\nLe sage sourit : « Chaque échec est une marche. » Rasmané persévéra et réussit.",
- "lesson": "La patience transforme les échecs en leçons.",
- "advice": "Fixe-toi un petit progrès par jour, et fête-le.",
- "finale": "Rien de grand ne naît sans la patience de recommencer.",
- "title_en": "Rasmané's Basket",
- "intro_en": "Rasmané was learning to use the Basket from an old sage.",
- "story_en": "Rasmané was learning to use the Basket from an old sage.\n\nDiscouraged by failures, Rasmané wanted to quit.\n\nThe sage smiled: \"Every failure is a step.\" Rasmané persevered and succeeded.",
- "lesson_en": "Patience turns failures into lessons.",
- "advice_en": "Set a small daily progress goal, and celebrate it.",
- "finale_en": "Nothing great is born without the patience to begin again."
+ "intro": "Yacine remettait toujours ses devoirs au lendemain, jusqu'au grand examen.",
+ "story": "Yacine disait : « Je le ferai demain. » Chaque jour, il repoussait ses devoirs, jouant dehors avec ses amis. Le cahier se remplissait de pages vides. Le jour de l'examen, il découvrit qu'il n'avait presque rien retenu, et trembla devant la copie.\n\nSon maître lui dit sans colère : « Demain n'existe pas : on y arrive toujours le jour d'après. » Yacine commença alors à faire dix minutes de devoirs chaque jour. À l'examen suivant, il se sentit prêt, et sa note le prouva.",
+ "lesson": "Le lendemain n'arrive jamais : on ne vit qu'aujourd'hui.",
+ "advice": "Fais dix minutes de ce que tu repousses, dès aujourd'hui.",
+ "finale": "Demain est le pays des paresseux.",
+ "title_en": "The Homework Notebook",
+ "intro_en": "Yacine always put homework off until tomorrow, until the big exam.",
+ "story_en": "Yacine said: 'I'll do it tomorrow.' Every day he put off his homework, playing outside with friends. The notebook filled with empty pages. On exam day he discovered he had retained almost nothing, and trembled at the paper.\n\nHis teacher told him without anger: 'Tomorrow doesn't exist: we always reach it the day after.' Yacine then began doing ten minutes of homework each day. At the next exam he felt ready, and his grade proved it.",
+ "lesson_en": "Tomorrow never arrives: we only live today.",
+ "advice_en": "Do ten minutes of what you put off, starting today.",
+ "finale_en": "Tomorrow is the land of the lazy."
 }

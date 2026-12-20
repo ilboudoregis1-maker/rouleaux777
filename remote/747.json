@@ -1,16 +1,16 @@
 {
  "id": 747,
- "title": "Le puits de Kadi",
+ "title": "Le guérisseur du village",
  "collection": 11,
- "intro": "Kadi avait reçu le puits et croyait que tout allait changer.",
- "story": "Kadi avait reçu le puits et croyait que tout allait changer.\n\nMais rien ne bougea : les jours se ressemblaient, et l'impatience grandissait.\n\nAlors Kadi comprit qu'il fallait d'abord changer ses habitudes, un geste après l'autre.",
- "lesson": "Un cadeau ne change rien si l'on ne change pas soi-même.",
- "advice": "Avant de rêver grand, fais bien le petit travail du jour.",
- "finale": "Ce qu'on construit chaque jour pèse plus que ce qu'on reçoit un jour.",
- "title_en": "Kadi's Well",
- "intro_en": "Kadi had received the Well and believed everything would change.",
- "story_en": "Kadi had received the Well and believed everything would change.\n\nBut nothing moved: days looked alike and impatience grew.\n\nThen Kadi understood that habits had to change first, one gesture at a time.",
- "lesson_en": "A gift changes nothing if we do not change ourselves.",
- "advice_en": "Before dreaming big, do today's small work well.",
- "finale_en": "What we build each day outweighs what we receive in one day."
+ "intro": "Un guérisseur savait soigner beaucoup de choses, mais reconnaissait les limites de son savoir.",
+ "story": "Le vieux Mamadou connaissait les plantes et soulageait les petits maux du village. Un jour, un enfant arriva avec une forte fièvre et une toux qui ne passait pas. Mamadou l'examina longuement, puis dit : « Ce n'est pas pour moi. Il faut aller au dispensaire. »\n\nLa mère protesta : « Mais tu soignes tout ! » Il répondit : « Je soigne ce que je connais. Celui-ci demande plus. » Il l'accompagna lui-même au dispensaire. L'enfant guérit. Le village lui fit encore plus confiance : celui qui avoue ses limites est celui en qui on peut croire.",
+ "lesson": "Reconnaître les limites de son savoir inspire la confiance et sauve des vies.",
+ "advice": "Quand une situation dépasse tes compétences, oriente vers quelqu'un qui sait.",
+ "finale": "L'humilité est la meilleure des médecines.",
+ "title_en": "The Village Healer",
+ "intro_en": "A healer could treat many things, but recognized the limits of his knowledge.",
+ "story_en": "Old Mamadou knew plants and relieved the village's small ailments. One day a child arrived with a high fever and a cough that wouldn't pass. Mamadou examined him at length, then said: 'This is not for me. We must go to the clinic.'\n\nThe mother protested: 'But you treat everything!' He answered: 'I treat what I know. This one needs more.' He accompanied them himself to the clinic. The child recovered. The village trusted him even more: one who admits limits is one in whom we can believe.",
+ "lesson_en": "Recognizing the limits of one's knowledge inspires trust and saves lives.",
+ "advice_en": "When a situation exceeds your skills, refer to someone who knows.",
+ "finale_en": "Humility is the best medicine."
 }

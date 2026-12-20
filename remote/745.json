@@ -1,16 +1,16 @@
 {
  "id": 745,
- "title": "Le moulin de Kadi",
+ "title": "L'artisan de la rue",
  "collection": 9,
- "intro": "Kadi avait perdu le moulin par négligence.",
- "story": "Kadi avait perdu le moulin par négligence.\n\nIl accusa d'abord le vent, puis ses frères, puis la malchance.\n\nQuand Kadi reconnut son erreur, la solution apparut aussitôt.",
- "lesson": "Reconnaître sa faute est le premier pas pour la réparer.",
- "advice": "Au lieu de chercher un coupable, cherche ce que tu peux corriger.",
- "finale": "L'humilité ouvre les portes que l'orgueil verrouille.",
- "title_en": "Kadi's Mill",
- "intro_en": "Kadi had lost the Mill through carelessness.",
- "story_en": "Kadi had lost the Mill through carelessness.\n\nFirst blamed the wind, then the brothers, then bad luck.\n\nWhen Kadi admitted the mistake, the solution appeared at once.",
- "lesson_en": "Admitting a fault is the first step to repairing it.",
- "advice_en": "Instead of seeking a culprit, seek what you can fix.",
- "finale_en": "Humility opens doors that pride locks."
+ "intro": "Un jeune diplômé méprisait l'artisan de la rue, jusqu'à ce que son téléphone ne marche plus.",
+ "story": "Dramane, fier de son diplôme, passait chaque jour devant le petit atelier de réparation de Bakary sans le saluer. « Un simple réparateur », pensait-il. Un jour, son téléphone tomba en panne, avec tous ses contacts et ses documents. Les boutiques de la ville lui dirent de racheter un neuf.\n\nPar désespoir, il alla voir Bakary, qui répara l'appareil en vingt minutes, pour une somme modeste. Dramane resta muet. Il remercia, honteux, et salua Bakary à chaque passage. Il comprit que le respect se mérite par le service rendu, pas par le diplôme.",
+ "lesson": "Chaque métier est utile, et le mépris est souvent la marque de l'ignorance.",
+ "advice": "Salue ceux dont le métier t'est utile, même si tu ne le connais pas.",
+ "finale": "Le vrai savoir sait respecter les mains.",
+ "title_en": "The Street Craftsman",
+ "intro_en": "A young graduate scorned the street craftsman, until his phone stopped working.",
+ "story_en": "Dramane, proud of his diploma, passed Bakary's small repair workshop every day without greeting him. 'A mere repairman,' he thought. One day his phone broke, with all his contacts and documents. City shops told him to buy a new one.\n\nOut of desperation he went to Bakary, who repaired the device in twenty minutes for a modest sum. Dramane stood speechless. He thanked him, ashamed, and greeted Bakary at every pass. He understood that respect is earned by service rendered, not by diplomas.",
+ "lesson_en": "Every trade is useful, and scorn is often the mark of ignorance.",
+ "advice_en": "Greet those whose trade is useful to you, even if you do not know it.",
+ "finale_en": "True knowledge knows how to respect hands."
 }

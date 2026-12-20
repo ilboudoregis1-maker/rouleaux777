@@ -1,16 +1,16 @@
 {
  "id": 715,
- "title": "La pirogue de Issa",
+ "title": "La brouette cassée",
  "collection": 1,
- "intro": "Issa avait perdu la pirogue par négligence.",
- "story": "Issa avait perdu la pirogue par négligence.\n\nIl accusa d'abord le vent, puis ses frères, puis la malchance.\n\nQuand Issa reconnut son erreur, la solution apparut aussitôt.",
- "lesson": "Reconnaître sa faute est le premier pas pour la réparer.",
- "advice": "Au lieu de chercher un coupable, cherche ce que tu peux corriger.",
- "finale": "L'humilité ouvre les portes que l'orgueil verrouille.",
- "title_en": "Issa's Canoe",
- "intro_en": "Issa had lost the Canoe through carelessness.",
- "story_en": "Issa had lost the Canoe through carelessness.\n\nFirst blamed the wind, then the brothers, then bad luck.\n\nWhen Issa admitted the mistake, the solution appeared at once.",
- "lesson_en": "Admitting a fault is the first step to repairing it.",
- "advice_en": "Instead of seeking a culprit, seek what you can fix.",
- "finale_en": "Humility opens doors that pride locks."
+ "intro": "Une brouette grinçait depuis des mois, et personne ne la graissait.",
+ "story": "La brouette de la famille grinçait depuis longtemps. « Ça passera », disait le père. Un jour, la roue se détacha en pleine charge de briques, qui s'éparpillèrent sur la route. Tout le chantier s'arrêta pour la journée.\n\nL'oncle Salif ramassa la roue et dit : « Un peu d'huile il y a un mois aurait coûté deux pièces. Maintenant, c'est une journée entière perdue. » Depuis, on graisse la brouette tous les dimanches, et on a pris l'habitude d'entretenir ce qui grince avant qu'il ne casse.",
+ "lesson": "Un petit entretien évite une grande panne.",
+ "advice": "Quand quelque chose grince, occupe-toi-en avant qu'il ne casse.",
+ "finale": "Ce qui grince demande un peu d'huile.",
+ "title_en": "The Broken Wheelbarrow",
+ "intro_en": "A wheelbarrow had creaked for months, and nobody greased it.",
+ "story_en": "The family's wheelbarrow had creaked for a long time. 'It will pass,' said the father. One day the wheel came off under a load of bricks, which scattered across the road. The whole construction site stopped for the day.\n\nUncle Salif picked up the wheel and said: 'A bit of oil a month ago would have cost two coins. Now it's a whole day lost.' Since then they grease the wheelbarrow every Sunday, and took up the habit of maintaining what creaks before it breaks.",
+ "lesson_en": "Small maintenance avoids a big breakdown.",
+ "advice_en": "When something creaks, tend to it before it breaks.",
+ "finale_en": "What creaks asks for a little oil."
 }

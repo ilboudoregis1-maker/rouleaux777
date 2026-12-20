@@ -1,16 +1,16 @@
 {
  "id": 734,
- "title": "La graine de Rasmané",
+ "title": "Le faiseur de pluie",
  "collection": 9,
- "intro": "Rasmané apprenait à se servir de la graine auprès d'un vieux sage.",
- "story": "Rasmané apprenait à se servir de la graine auprès d'un vieux sage.\n\nDécouragé par les échecs, Rasmané voulut tout abandonner.\n\nLe sage sourit : « Chaque échec est une marche. » Rasmané persévéra et réussit.",
- "lesson": "La patience transforme les échecs en leçons.",
- "advice": "Fixe-toi un petit progrès par jour, et fête-le.",
- "finale": "Rien de grand ne naît sans la patience de recommencer.",
- "title_en": "Rasmané's Seed",
- "intro_en": "Rasmané was learning to use the Seed from an old sage.",
- "story_en": "Rasmané was learning to use the Seed from an old sage.\n\nDiscouraged by failures, Rasmané wanted to quit.\n\nThe sage smiled: \"Every failure is a step.\" Rasmané persevered and succeeded.",
- "lesson_en": "Patience turns failures into lessons.",
- "advice_en": "Set a small daily progress goal, and celebrate it.",
- "finale_en": "Nothing great is born without the patience to begin again."
+ "intro": "Un vieil homme prétendait faire venir la pluie, mais il préparait aussi les champs.",
+ "story": "Dans un village, le vieux Soro passait pour faiseur de pluie. Chaque saison sèche, il chantait, dansait, priait. Mais il faisait aussi autre chose : il creusait des canaux, nettoyait les puits, semait de nouvelles graines. Un jeune lui demanda : « Qu'est-ce qui fait venir la pluie : tes chants ou tes canaux ? »\n\nSoro sourit : « Les chants donnent l'espérance, les canaux donnent l'eau. Les deux sont utiles. Mais celui qui espère sans creuser ne boira pas. » Le jeune comprit qu'espérer et agir doivent marcher ensemble.",
+ "lesson": "L'espérance sans action ne suffit pas, et l'action sans espérance s'essouffle.",
+ "advice": "Quand tu espères quelque chose, fais aussi un geste concret pour l'obtenir.",
+ "finale": "Creuse le canal, la pluie viendra.",
+ "title_en": "The Rainmaker",
+ "intro_en": "An old man claimed to bring rain, but also prepared the fields.",
+ "story_en": "In a village, old Soro was considered a rainmaker. Each dry season he sang, danced, prayed. But he also did something else: he dug canals, cleaned wells, sowed new seeds. A young man asked: 'What brings the rain: your songs or your canals?'\n\nSoro smiled: 'Songs give hope, canals give water. Both are useful. But whoever hopes without digging will not drink.' The young man understood that hope and action must walk together.",
+ "lesson_en": "Hope without action is not enough, and action without hope runs out of breath.",
+ "advice_en": "When you hope for something, also take a concrete step to obtain it.",
+ "finale_en": "Dig the canal, the rain will come."
 }
