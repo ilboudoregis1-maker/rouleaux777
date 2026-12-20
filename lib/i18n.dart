@@ -5,6 +5,12 @@ import 'services/user_state.dart';
 String appLang = 'fr';
 
 const Map<String, String> _en = {
+  'Mise à jour': 'Update',
+  'Mises à jour': 'Updates',
+  'Plus tard': 'Later',
+  'Mettre à jour': 'Update now',
+  'Tu es à jour.': 'You are up to date.',
+  'Une nouvelle version est disponible.': 'A new version is available.',
   'Argent et richesse': 'Money and wealth',
   'Amour et relations': 'Love and relationships',
   'Tristesse et épreuves': 'Sadness and hardship',

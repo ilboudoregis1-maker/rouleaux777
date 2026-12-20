@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 import 'theme.dart';
+import 'update.dart';
 import 'i18n.dart';
 import 'splash.dart';
 import 'services/library_service.dart';
@@ -17,6 +18,7 @@ Future<void> main() async {
   await lib.load();
   final user = UserState();
   await user.init();
+  lib.refreshRemote().then((_) => user.ping());
   runApp(MultiProvider(
     providers: [
       Provider<LibraryService>.value(value: lib),
@@ -52,6 +54,16 @@ class Shell extends StatefulWidget {
 
 class _ShellState extends State<Shell> {
   int _i = 0;
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) async {
+      if (updateChecked) return;
+      updateChecked = true;
+      final m = await fetchUpdate();
+      if (m != null && mounted) showUpdate(context, m);
+    });
+  }
   @override
   Widget build(BuildContext context) => Scaffold(
         body: IndexedStack(index: _i, children: const [

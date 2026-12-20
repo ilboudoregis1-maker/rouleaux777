@@ -1,3 +1,4 @@
+import '../update.dart';
 import '../i18n.dart';
 import 'dart:math';
 import 'package:flutter/material.dart';
@@ -59,7 +60,7 @@ class HomeScreen extends StatelessWidget {
               style: TextStyle(
                   letterSpacing: 2, fontWeight: FontWeight.bold, fontSize: 16)),
         ]),
-        actions: [LangToggle(), ThemeToggle()],
+        actions: [LangToggle(), UpdateButton(), ThemeToggle()],
       ),
       body: ListView(padding: const EdgeInsets.only(bottom: 24), children: [
         FadeIn(

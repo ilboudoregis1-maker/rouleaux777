@@ -47,6 +47,8 @@ class UserState extends ChangeNotifier {
     notifyListeners();
   }
 
+  void ping() => notifyListeners();
+
   // --- Thème ---
   void toggleTheme() {
     themeMode = themeMode == ThemeMode.dark ? ThemeMode.light : ThemeMode.dark;
