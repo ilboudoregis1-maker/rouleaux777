@@ -44,7 +44,7 @@ class JourneyScreen extends StatelessWidget {
     ];
 
     return Scaffold(
-      appBar: AppBar(title: Text(tx('Mon parcours')), actions: [ThemeToggle()]),
+      appBar: AppBar(title: Text(tx('Mon parcours')), actions: [LangToggle(), ThemeToggle()]),
       body: ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 32), children: [
         Center(
           child: SizedBox(
@@ -75,13 +75,13 @@ class JourneyScreen extends StatelessWidget {
         ),
         const SizedBox(height: 20),
         Row(children: [
-          _Mini(Icons.local_fire_department, '${u.currentStreak}', 'Série'),
+          _Mini(Icons.local_fire_department, '${u.currentStreak}', tx('Série')),
           const SizedBox(width: 10),
-          _Mini(Icons.emoji_events_outlined, '${u.bestStreak}', 'Record'),
+          _Mini(Icons.emoji_events_outlined, '${u.bestStreak}', tx('Record')),
           const SizedBox(width: 10),
-          _Mini(Icons.explore_outlined, '${explored.length}/21', 'Collections'),
+          _Mini(Icons.explore_outlined, '${explored.length}/21', tx('Collections')),
         ]),
-        const SectionTitle('Badges'),
+        SectionTitle(tx('Badges')),
         Wrap(spacing: 10, runSpacing: 10, children: [
           for (final b in badges)
             Container(
@@ -98,23 +98,23 @@ class JourneyScreen extends StatelessWidget {
                 const SizedBox(width: 10),
                 Expanded(
                   child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                    Text(b.title,
+                    Text(tx(b.title),
                         style: TextStyle(
                             fontSize: 13,
                             fontWeight: FontWeight.bold,
                             color: b.unlocked ? context.fg : context.muted)),
-                    Text(b.desc, style: TextStyle(fontSize: 10, color: context.muted)),
+                    Text(tx(b.desc), style: TextStyle(fontSize: 10, color: context.muted)),
                   ]),
                 ),
               ]),
             ),
         ]),
-        const SectionTitle('Progression par collection'),
+        SectionTitle(tx('Progression par collection')),
         for (var c = 1; c <= 21; c++) _collRow(context, lib, u, c),
-        const SectionTitle('Historique de lecture'),
+        SectionTitle(tx('Historique de lecture')),
         if (hist.isEmpty) Text(tx('Rien pour l\'instant.'), style: TextStyle(color: context.muted)),
         for (final m in hist.take(15)) RouleauTile(m),
-        const SectionTitle('Leçons déjà découvertes'),
+        SectionTitle(tx('Leçons déjà découvertes')),
         if (readList.isEmpty)
           Text(tx('Termine un rouleau pour le débloquer.'), style: TextStyle(color: context.muted)),
         for (final m in readList) RouleauTile(m),

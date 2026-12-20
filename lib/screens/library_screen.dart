@@ -44,7 +44,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
     return Scaffold(
       appBar: AppBar(
         title: Text(_col == null ? tx('Bibliothèque') : collectionName(_col!)),
-        actions: [ThemeToggle()],
+        actions: [LangToggle(), ThemeToggle()],
       ),
       floatingActionButton: list.isEmpty
           ? null

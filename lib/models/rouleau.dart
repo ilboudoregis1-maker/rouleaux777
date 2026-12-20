@@ -1,3 +1,4 @@
+import '../i18n.dart';
 const collections = [
   'Argent et richesse',
   'Amour et relations',
@@ -22,7 +23,7 @@ const collections = [
   'Grandes leçons de l\'existence',
 ];
 
-String collectionName(int c) => collections[(c - 1).clamp(0, 20)];
+String collectionName(int c) => tx(collections[(c - 1).clamp(0, 20)]);
 String num3(int id) => id.toString().padLeft(3, '0');
 
 class RouleauMeta {

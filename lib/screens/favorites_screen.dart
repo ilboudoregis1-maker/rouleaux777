@@ -18,7 +18,7 @@ class FavoritesScreen extends StatelessWidget {
         .whereType<RouleauMeta>()
         .toList();
     return Scaffold(
-      appBar: AppBar(title: Text(tx('Favoris')), actions: [ThemeToggle()]),
+      appBar: AppBar(title: Text(tx('Favoris')), actions: [LangToggle(), ThemeToggle()]),
       body: favs.isEmpty
           ? Center(
               child: Padding(
