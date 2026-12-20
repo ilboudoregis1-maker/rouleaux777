@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 import 'theme.dart';
+import 'splash.dart';
 import 'services/library_service.dart';
 import 'services/user_state.dart';
 import 'screens/home_screen.dart';
@@ -35,7 +36,7 @@ class App extends StatelessWidget {
       theme: buildTheme(Brightness.light),
       darkTheme: buildTheme(Brightness.dark),
       themeMode: mode,
-      home: const Shell(),
+      home: const SplashScreen(next: Shell()),
     );
   }
 }

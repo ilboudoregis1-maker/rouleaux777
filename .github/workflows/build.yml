@@ -21,6 +21,7 @@ jobs:
       - run: python3 tools/build_index.py
       - run: flutter create --platforms=android --org com.cnscorp --project-name rouleaux777 .
       - run: flutter pub get
+      - run: pip install pillow -q && python3 tools/make_icon.py
       - name: Icône de l'app
         run: dart run flutter_launcher_icons
         continue-on-error: true
@@ -29,11 +30,11 @@ jobs:
           M=android/app/src/main/AndroidManifest.xml
           sed -i 's|android:label="rouleaux777"|android:label="777 ROULEAUX"|' $M
           sed -i 's|<application|<queries><intent><action android:name="android.intent.action.TTS_SERVICE"/></intent></queries>\n    <application|' $M
-      - run: flutter build apk --release
+      - run: flutter build apk --release --split-per-abi
       - name: Publier l'APK en Release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          cp build/app/outputs/flutter-apk/app-release.apk 777-rouleaux.apk
+          cp build/app/outputs/flutter-apk/app-arm64-v8a-release.apk 777-rouleaux.apk
           gh release delete latest --cleanup-tag --yes || true
           gh release create latest 777-rouleaux.apk --title "777 ROULEAUX (dernière version)" --notes "Build ${{ github.sha }}"
