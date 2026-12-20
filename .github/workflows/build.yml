@@ -3,6 +3,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -28,7 +30,10 @@ jobs:
           sed -i 's|android:label="rouleaux777"|android:label="777 ROULEAUX"|' $M
           sed -i 's|<application|<queries><intent><action android:name="android.intent.action.TTS_SERVICE"/></intent></queries>\n    <application|' $M
       - run: flutter build apk --release
-      - uses: actions/upload-artifact@v4
-        with:
-          name: 777-rouleaux-apk
-          path: build/app/outputs/flutter-apk/app-release.apk
+      - name: Publier l'APK en Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cp build/app/outputs/flutter-apk/app-release.apk 777-rouleaux.apk
+          gh release delete latest --cleanup-tag --yes || true
+          gh release create latest 777-rouleaux.apk --title "777 ROULEAUX (dernière version)" --notes "Build ${{ github.sha }}"
