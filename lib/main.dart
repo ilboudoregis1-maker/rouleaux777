@@ -57,6 +57,7 @@ class _ShellState extends State<Shell> {
           JourneyScreen(),
         ]),
         bottomNavigationBar: NavigationBar(
+          labelBehavior: NavigationDestinationLabelBehavior.alwaysHide,
           selectedIndex: _i,
           onDestinationSelected: (i) {
             HapticFeedback.selectionClick();
