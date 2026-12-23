@@ -12,7 +12,7 @@ import 'i18n.dart';
 const int appBuild = int.fromEnvironment('BUILD', defaultValue: 1);
 const _base =
     'https://raw.githubusercontent.com/ilboudoregis1-maker/rouleaux777/main/remote';
-const _or = Color(0xFFFFD27A), _nuit = Color(0xFF0B1330);
+const _or = Color(0xFFFFD27A), _encre = Color(0xFF0B2A66);
 bool _ouvert = false;
 Timer? _timer;
 
@@ -69,19 +69,10 @@ class _Ecran extends StatefulWidget {
   State<_Ecran> createState() => _EcranState();
 }
 
-class _EcranState extends State<_Ecran> with SingleTickerProviderStateMixin {
-  late final AnimationController anim =
-      AnimationController(vsync: this, duration: const Duration(seconds: 1))
-        ..repeat(reverse: true);
+class _EcranState extends State<_Ecran> {
   double? avance;
   String etat = '';
   String? chemin;
-
-  @override
-  void dispose() {
-    anim.dispose();
-    super.dispose();
-  }
 
   void afficher(String t) {
     if (mounted) {
@@ -130,61 +121,119 @@ class _EcranState extends State<_Ecran> with SingleTickerProviderStateMixin {
     afficher(r.type == ResultType.done ? '' : r.message);
   }
 
+  List<String> get _points {
+    final l = ((widget.m['notes'] as String?) ?? '')
+        .split(RegExp(r'[\n;•]'))
+        .map((s) => s.trim())
+        .where((s) => s.isNotEmpty)
+        .toList();
+    return l.isEmpty ? [tx('Plus rapide'), tx('Corrections')] : l;
+  }
+
+  Widget _anneau() {
+    // Une fois le fichier complet, l'anneau reste à 100 %.
+    final part = avance ?? (chemin != null ? 1.0 : null);
+    return Container(
+      width: 160,
+      height: 160,
+      decoration: const BoxDecoration(
+          shape: BoxShape.circle,
+          boxShadow: [BoxShadow(color: Color(0x59FFD27A), blurRadius: 55, spreadRadius: 6)]),
+      child: Stack(alignment: Alignment.center, children: [
+        SizedBox.expand(
+            child: Padding(
+                padding: const EdgeInsets.all(5),
+                child: CircularProgressIndicator(
+                    value: part ?? 0,
+                    strokeWidth: 10,
+                    color: _or,
+                    backgroundColor: const Color(0xFF4A9FE6)))),
+        Container(
+            width: 140,
+            height: 140,
+            alignment: Alignment.center,
+            decoration: const BoxDecoration(color: Colors.white, shape: BoxShape.circle),
+            child: part == null
+                ? const Icon(Icons.arrow_downward_rounded, size: 58, color: _encre)
+                : Text('${(part * 100).floor()} %',
+                    style: const TextStyle(fontSize: 32, fontWeight: FontWeight.w800, color: _encre))),
+      ]),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final force = widget.m['force'] == true;
-    final notes = (widget.m['notes'] as String?) ?? '';
+    const blanc = TextStyle(color: Colors.white, fontSize: 16, fontFamily: 'sans-serif');
     return PopScope(
       canPop: !force,
       child: Scaffold(
         body: Container(
+          width: double.infinity,
+          height: double.infinity,
           decoration: const BoxDecoration(
-              gradient: LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight,
-                  colors: [Color(0xFF3B4FA8), _nuit, Color(0xFF03050F)])),
+              gradient: LinearGradient(
+                  begin: Alignment(-0.6, -1),
+                  end: Alignment(0.6, 1),
+                  colors: [Color(0xFF00C2E0), Color(0xFF2F6FE4), Color(0xFF07122E)],
+                  stops: [0, 0.48, 1])),
           child: SafeArea(
             child: Center(
               child: SingleChildScrollView(
                 padding: const EdgeInsets.all(24),
                 child: Column(children: [
-                  ScaleTransition(
-                    scale: Tween(begin: 1.0, end: 1.07).animate(anim),
-                    child: SizedBox(width: 150, height: 150, child: Stack(fit: StackFit.expand, children: [
-                      Container(margin: const EdgeInsets.all(10), decoration: const BoxDecoration(
-                          shape: BoxShape.circle, color: Colors.white,
-                          boxShadow: [BoxShadow(color: Color(0x99FFD27A), blurRadius: 40, spreadRadius: 6)])),
-                      if (avance != null)
-                        CircularProgressIndicator(value: avance, strokeWidth: 8, color: _or),
-                      Center(child: avance == null
-                          ? const Icon(Icons.rocket_launch, size: 64, color: _nuit)
-                          : Text('${(avance! * 100).round()} %',
-                              style: const TextStyle(fontSize: 26, fontWeight: FontWeight.bold, color: _nuit))),
-                    ])),
+                  _anneau(),
+                  const SizedBox(height: 32),
+                  Text(tx('Mise à jour disponible'),
+                      textAlign: TextAlign.center,
+                      style: blanc.copyWith(fontSize: 26, fontWeight: FontWeight.w800)),
+                  const SizedBox(height: 8),
+                  Text('777 ROULEAUX ${widget.m['version'] ?? ''}',
+                      style: blanc.copyWith(color: _or)),
+                  const SizedBox(height: 22),
+                  Container(
+                    width: double.infinity,
+                    padding: const EdgeInsets.fromLTRB(18, 14, 18, 14),
+                    decoration: BoxDecoration(
+                        color: const Color(0x21FFFFFF), borderRadius: BorderRadius.circular(22)),
+                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                      for (final p in _points)
+                        Padding(
+                          padding: const EdgeInsets.symmetric(vertical: 4),
+                          child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                            const Text('•   ', style: blanc),
+                            Expanded(child: Text(p, style: blanc)),
+                          ]),
+                        ),
+                    ]),
                   ),
-                  const SizedBox(height: 24),
-                  Text(tx('Mise à jour'), textAlign: TextAlign.center,
-                      style: const TextStyle(color: Colors.white, fontSize: 26, fontWeight: FontWeight.bold)),
-                  const SizedBox(height: 6),
-                  Text('${widget.m['version'] ?? ''}', style: const TextStyle(color: _or, fontSize: 16)),
-                  const SizedBox(height: 16),
-                  Text(notes.isNotEmpty ? notes : tx('Une nouvelle version est disponible.'),
-                      textAlign: TextAlign.center, style: const TextStyle(color: Colors.white)),
                   if (etat != '')
-                    Padding(padding: const EdgeInsets.only(top: 14),
-                        child: Text(etat, textAlign: TextAlign.center, style: const TextStyle(color: _or))),
-                  const SizedBox(height: 26),
-                  FilledButton.icon(
-                      style: FilledButton.styleFrom(backgroundColor: _or, foregroundColor: _nuit,
-                          minimumSize: const Size(double.infinity, 56)),
-                      onPressed: avance != null ? null : (chemin == null ? telecharger : installer),
-                      icon: const Icon(Icons.download),
-                      label: Text(tx(chemin == null ? 'Mettre à jour' : 'Installer'),
-                          style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold))),
+                    Padding(
+                        padding: const EdgeInsets.only(top: 14),
+                        child: Text(etat, textAlign: TextAlign.center, style: blanc.copyWith(color: _or))),
+                  const SizedBox(height: 44),
+                  SizedBox(
+                    width: double.infinity,
+                    height: 54,
+                    child: FilledButton(
+                        style: FilledButton.styleFrom(
+                            backgroundColor: _or,
+                            foregroundColor: _encre,
+                            disabledBackgroundColor: const Color(0x99B9A985),
+                            disabledForegroundColor: _encre,
+                            shape: const StadiumBorder()),
+                        onPressed: avance != null ? null : (chemin == null ? telecharger : installer),
+                        child: Text(
+                            tx(avance != null
+                                ? 'Téléchargement…'
+                                : (chemin == null ? 'Mettre à jour' : 'Installer')),
+                            style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800, fontFamily: 'sans-serif'))),
+                  ),
+                  const SizedBox(height: 10),
                   if (!force)
-                    TextButton.icon(
+                    TextButton(
                         onPressed: () => Navigator.pop(context),
-                        icon: const Icon(Icons.alarm, color: Colors.white),
-                        label: Text(tx('Me rappeler dans 1 heure'),
-                            style: const TextStyle(color: Colors.white))),
+                        child: Text('⏰ ${tx('Me rappeler dans 1 heure')}', style: blanc.copyWith(fontSize: 15))),
                 ]),
               ),
             ),

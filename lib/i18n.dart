@@ -5,6 +5,10 @@ import 'services/user_state.dart';
 String appLang = 'fr';
 
 const Map<String, String> _en = {
+  'Mise à jour disponible': 'Update available',
+  'Téléchargement…': 'Downloading…',
+  'Plus rapide': 'Faster',
+  'Corrections': 'Fixes',
   'Mise à jour': 'Update',
   'Installer': 'Install',
   'Me rappeler dans 1 heure': 'Remind me in 1 hour',
