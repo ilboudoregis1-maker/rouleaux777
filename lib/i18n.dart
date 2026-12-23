@@ -6,6 +6,10 @@ String appLang = 'fr';
 
 const Map<String, String> _en = {
   'Mise à jour': 'Update',
+  'Installer': 'Install',
+  'Me rappeler dans 1 heure': 'Remind me in 1 hour',
+  'Échec du téléchargement, réessaie.': 'Download failed, try again.',
+  'Autorise l’installation, puis touche « Installer ».': 'Allow installs, then tap “Install”.',
   'Mises à jour': 'Updates',
   'Plus tard': 'Later',
   'Mettre à jour': 'Update now',

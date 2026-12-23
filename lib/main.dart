@@ -57,11 +57,8 @@ class _ShellState extends State<Shell> {
   @override
   void initState() {
     super.initState();
-    WidgetsBinding.instance.addPostFrameCallback((_) async {
-      if (updateChecked) return;
-      updateChecked = true;
-      final m = await fetchUpdate();
-      if (m != null && mounted) showUpdate(context, m);
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) surveillerMaj(context);
     });
   }
   @override
