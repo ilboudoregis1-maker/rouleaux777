@@ -1,3 +1,4 @@
+import 'conditions.dart' show Conditions;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
@@ -41,7 +42,7 @@ class App extends StatelessWidget {
       theme: buildTheme(Brightness.light),
       darkTheme: buildTheme(Brightness.dark),
       themeMode: mode,
-      home: splashDone ? const Shell() : const SplashScreen(next: Shell()),
+      home: Conditions(splashDone ? const Shell() : const SplashScreen(next: Shell())),
     );
   }
 }
